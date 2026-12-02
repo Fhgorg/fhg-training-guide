@@ -1,0 +1,599 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phase 7: App Development · FHG</title></head>
+<body style="margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div id="fhg-guide"><style>
+#fhg-guide{--p:#7139E8;--lp:#F3EDFF;--dp:#20143A;color:#2a2340;font-size:16px;line-height:1.65;max-width:860px;margin:0 auto;padding:24px 16px 60px;box-sizing:border-box}
+#fhg-guide *{box-sizing:border-box}
+#fhg-guide .fhg-hero{background:var(--dp);color:#fff;border-radius:16px;padding:28px 24px;margin-bottom:28px}
+#fhg-guide .fhg-hero small{color:#cdbcff;letter-spacing:.08em;text-transform:uppercase;font-weight:600;font-size:12px}
+#fhg-guide .fhg-hero h1{color:#fff;margin:6px 0 4px;font-size:28px;line-height:1.25}
+#fhg-guide .fhg-hero p{margin:0;color:#e6ddff}
+#fhg-guide .fhg-gate{background:#fff;border:1px solid #e7defc;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 8px 28px rgba(32,20,58,.06)}
+#fhg-guide .fhg-gate h2{margin:0 0 6px;color:var(--dp);font-size:20px;border:0;padding:0}
+#fhg-guide .fhg-gate p{margin:0 0 18px;color:#5b5470;font-size:15px}
+#fhg-guide .fhg-gate form{display:flex;gap:10px;max-width:420px;margin:0 auto;flex-wrap:wrap}
+#fhg-guide .fhg-gate input{flex:1 1 200px;padding:12px 14px;border:1px solid #d6c8fb;border-radius:10px;font-size:16px;outline:none}
+#fhg-guide .fhg-gate input:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--lp)}
+#fhg-guide .fhg-gate button{flex:1 1 120px;background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;font-weight:600;cursor:pointer}
+#fhg-guide .fhg-err{color:#c0262d;font-size:14px;min-height:20px;margin-top:10px}
+#fhg-guide h2{color:var(--dp);font-size:22px;margin:40px 0 12px;padding-top:16px;border-top:2px solid var(--lp)}
+#fhg-guide #fhg-content>h2:first-child{border-top:0;margin-top:0;padding-top:0}
+#fhg-guide strong{color:var(--dp)}
+#fhg-guide .fhg-tw{overflow-x:auto;margin:14px 0 18px;border:1px solid #e7defc;border-radius:12px}
+#fhg-guide table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+#fhg-guide th{background:var(--lp);color:var(--dp);text-align:left;padding:10px 12px;font-weight:700}
+#fhg-guide td{padding:10px 12px;border-top:1px solid #eee7fd;vertical-align:top}
+#fhg-guide ul,#fhg-guide ol{padding-left:22px}
+#fhg-guide li{margin:5px 0}
+#fhg-guide li.fhg-task{list-style:none;margin-left:-22px}
+#fhg-guide li.fhg-task label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+#fhg-guide li.fhg-task input{width:18px;height:18px;margin-top:4px;accent-color:var(--p);flex:0 0 auto}
+#fhg-guide li.fhg-task input:checked+span{color:#8a84a0;text-decoration:line-through}
+#fhg-guide .fhg-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:10px;flex-wrap:wrap}
+#fhg-guide .fhg-bar span{font-size:14px;color:#5b5470}
+#fhg-guide .fhg-bar button{background:none;border:1px solid #d6c8fb;color:var(--p);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+@media(max-width:600px){#fhg-guide .fhg-hero h1{font-size:23px}}
+
+#fhg-guide a{color:var(--p)}
+#fhg-guide .fhg-btn{display:inline-block;background:var(--p);color:#fff !important;text-decoration:none;font-weight:600;border-radius:10px;padding:11px 18px;margin:6px 0 10px}
+#fhg-guide .fhg-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 22px;font-size:15px}
+#fhg-guide .fhg-nav a{text-decoration:none;font-weight:600}
+#fhg-guide .fhg-toc{background:var(--lp);border-radius:12px;padding:14px 18px;margin:0 0 24px}
+#fhg-guide .fhg-toc b{color:var(--dp)}
+#fhg-guide .fhg-toc ol{margin:8px 0 0;padding-left:20px}
+#fhg-guide table.narrow{min-width:0}
+#fhg-guide pre{background:#F8F5FF;border:1px solid #e7defc;border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:15px;line-height:1.7;margin:8px 0 16px}
+#fhg-guide pre code{font-family:ui-monospace,Menlo,Consolas,monospace;color:#20143A;white-space:pre;font-size:14px}
+#fhg-guide h3{color:var(--dp);font-size:18px;margin:28px 0 8px}
+#fhg-guide .fhg-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:2px solid var(--lp)}
+</style>
+<div class="fhg-hero"><small>FHG · Phase 7 · 3 weeks</small><h1>Phase 7: App Development</h1><p>Design, build and test a simple mobile app, from no-code to Flutter.</p></div>
+<div class="fhg-nav"><a href="index.html">← Back to the training guide</a></div><div id="fhg-content"><div class="fhg-toc"><b>In this course</b><ol><li><a href="#day-1-how-apps-work">Day 1: How apps work</a></li><li><a href="#day-2-planning-screens-and-user-flow">Day 2: Planning screens and user flow</a></li><li><a href="#day-3-designing-screens-in-figma">Day 3: Designing screens in Figma</a></li><li><a href="#day-4-brand-styling-and-a-clickable-prototype">Day 4: Brand styling and a clickable prototype</a></li><li><a href="#day-5-preparing-your-app-s-data-in-google-sheets">Day 5: Preparing your app's data in Google Sheets</a></li><li><a href="#day-6-creating-the-app-in-glide">Day 6: Creating the app in Glide</a></li><li><a href="#day-7-services-list-and-details-screens">Day 7: Services list and details screens</a></li><li><a href="#day-8-the-booking-form">Day 8: The booking form</a></li><li><a href="#day-9-sign-in-and-my-bookings">Day 9: Sign-in and "My bookings"</a></li><li><a href="#day-10-contact-screen-polish-and-testing-on-a-phone">Day 10: Contact screen, polish and testing on a phone</a></li><li><a href="#day-11-dart-basics-in-dartpad">Day 11: Dart basics in DartPad</a></li><li><a href="#day-12-flutter-basics-widgets">Day 12: Flutter basics: widgets</a></li><li><a href="#day-13-rebuilding-one-app-screen-in-flutter">Day 13: Rebuilding one app screen in Flutter</a></li><li><a href="#day-14-testing-fixing-bugs-and-sharing-apps">Day 14: Testing, fixing bugs and sharing apps</a></li><li><a href="#day-15-finish-and-present-your-module-project">Day 15: Finish and present your module project</a></li></ol></div><h2 id="how-this-course-works">How this course works</h2>
+<p>This course takes <strong>15 training days (3 weeks)</strong>: Week 1 is <strong>planning and designing the app</strong>, Week 2 is <strong>building it without code (Glide)</strong>, and Week 3 is <strong>real code basics (Flutter) and finishing</strong>.</p>
+<p>Every day: <strong>learn</strong> (about 1 hour), <strong>practise</strong> (about 2 hours), <strong>check yourself</strong>, and <strong>save your work</strong> in Google Drive under "FHG Training &gt; 7 App development".</p>
+<p><strong>What you need:</strong> a laptop, a smartphone for testing, your professional Gmail, free accounts on <strong>Figma</strong> (figma.com) and <strong>Glide</strong> (glideapps.com), and <strong>DartPad</strong> (dartpad.dev, no account needed). FlutterFlow (flutterflow.io) is another popular no-code tool; once you know Glide, your trainer may show it to you.</p>
+<p><strong>Your app for this course:</strong> a simple <strong>booking app</strong> for your practice business (for example "Book a cake order", "Book a gym session", "Book a phone repair"). Customers see services, book one, and see their bookings. If your trainer prefers, you can build a to-do or store app instead; the steps are the same.</p>
+<h2 id="week-1-planning-and-designing-the-app">Week 1: Planning and designing the app</h2>
+<h3 id="day-1-how-apps-work">Day 1: How apps work</h3>
+<p><strong>Goal:</strong> understand the parts of an app and choose what you will build.</p>
+<p><strong>What you need to know</strong></p>
+<div class="fhg-tw"><table class="narrow">
+<thead>
+<tr>
+<th>Part</th>
+<th>What it means</th>
+<th>Example in a booking app</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Screen</td>
+<td>One page of the app</td>
+<td>Services, Book, My bookings</td>
+</tr>
+<tr>
+<td>Component</td>
+<td>A building block on a screen</td>
+<td>Button, list, image, text field</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>The information the app saves and shows</td>
+<td>Services, prices, bookings</td>
+</tr>
+<tr>
+<td>User</td>
+<td>The person using the app, often signed in</td>
+<td>A customer with an email</td>
+</tr>
+<tr>
+<td>Navigation</td>
+<td>How you move between screens</td>
+<td>Tabs at the bottom</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Native apps</strong> are downloaded from Google Play or the App Store. <strong>Web apps</strong> open from a link and can be added to the phone's home screen. Glide builds web apps, which is perfect for small businesses and for learning.</li>
+<li><strong>No-code tools</strong> (Glide, FlutterFlow) let you build apps by clicking. <strong>Code</strong> (Flutter with the Dart language) gives full control.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open 3 apps on your phone that let you book or order something. For each, write down: the screens, what the main button says, and how many taps it takes to book.</li>
+<li>Decide your app's purpose in one sentence: "This app lets [customers] [book what] from [business]."</li>
+<li>Write the 3 main things a user must be able to do. Example:<ol>
+<li>See the list of services with prices</li>
+<li>Book a service for a date and time</li>
+<li>See their own bookings</li>
+</ol>
+</li>
+</ol>
+<p><strong>Practice task:</strong> finish your app research notes and purpose sentence.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app1"><span>I can explain screen, component, data, user and navigation</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app2"><span>I know the difference between a native app and a web app</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app3"><span>My app's purpose and 3 main tasks are written</span></label></li>
+</ul>
+<h3 id="day-2-planning-screens-and-user-flow">Day 2: Planning screens and user flow</h3>
+<p><strong>Goal:</strong> plan every screen and how users move between them.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Write <strong>user stories</strong>, one sentence each, in this style: "As a customer, I want to [action] so that [reason]." Write at least 6. Example: "As a customer, I want to see prices before booking so that I know what I will pay."</li>
+<li>List your <strong>screens</strong>. A simple booking app needs:<ul>
+<li><strong>Services</strong> (list of services with picture and price)</li>
+<li><strong>Service details</strong> (description, price, Book button)</li>
+<li><strong>Book</strong> (form: date, time, notes)</li>
+<li><strong>My bookings</strong> (only the signed-in user's bookings)</li>
+<li><strong>Profile / Contact</strong> (business details, WhatsApp button)</li>
+</ul>
+</li>
+<li>On paper, draw each screen as a phone-shaped box. Sketch where the title, images, lists and buttons go. This is called a <strong>wireframe</strong>.</li>
+<li>Draw arrows to show the <strong>user flow</strong>: Services → Service details → Book → My bookings.</li>
+<li>Take a photo of your sketches and save it in Drive.</li>
+</ol>
+<p><strong>Practice task:</strong> finish 6 user stories, 5 sketched screens and the user flow.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app4"><span>I wrote at least 6 user stories</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app5"><span>I sketched all 5 screens</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app6"><span>My user flow shows how a customer books a service</span></label></li>
+</ul>
+<h3 id="day-3-designing-screens-in-figma">Day 3: Designing screens in Figma</h3>
+<p><strong>Goal:</strong> turn your sketches into clean screen designs.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Go to <strong>figma.com</strong> and sign up with Google. Create a new <strong>Design file</strong> and name it "[Business] booking app".</li>
+<li>Press <strong>F</strong> (Frame tool) and choose a phone size from the right panel (for example <strong>Android Compact</strong> or <strong>iPhone 16</strong>). This is your first screen.</li>
+<li>Rename the frame "Services". Make 4 more frames for your other screens.</li>
+<li>Use <strong>Rectangle (R)</strong>, <strong>Text (T)</strong> and images (drag images from your computer into Figma) to build each screen following your sketches.</li>
+<li>Keep the same layout on every screen: title at the top, content in the middle, <strong>tab bar</strong> at the bottom with icons for Services, My bookings and Profile.</li>
+<li>Make buttons big enough to tap easily (about 48 pixels tall).</li>
+<li>Use <strong>Auto layout</strong> (Shift + A) on lists and buttons so spacing stays even.</li>
+</ol>
+<p><strong>Practice task:</strong> design all 5 screens in grey and white first (no colours yet).</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app7"><span>I can create frames, shapes and text in Figma</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app8"><span>All 5 screens are designed with a consistent layout</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app9"><span>Buttons are large enough to tap</span></label></li>
+</ul>
+<h3 id="day-4-brand-styling-and-a-clickable-prototype">Day 4: Brand styling and a clickable prototype</h3>
+<p><strong>Goal:</strong> apply your brand and make the design clickable like a real app.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Add your brand colours as <strong>colour styles</strong> in Figma (select a shape, click the style icon next to Fill, and create a style for each brand colour).</li>
+<li>Add your brand fonts as <strong>text styles</strong> (Heading, Body, Small).</li>
+<li>Apply the styles to all screens. Add your logo and real images.</li>
+<li>Click the <strong>Prototype</strong> tab (top right).</li>
+<li>Select the "View" or "Book" button on the Services screen, drag the small circle to the Service details frame, and set <strong>On tap → Navigate to</strong>.</li>
+<li>Connect every button and tab to the right screen.</li>
+<li>Click the <strong>Play</strong> (Present) button and test your prototype. Use the Figma mobile app to test it on your phone.</li>
+</ol>
+<p><strong>Practice task:</strong> finish the styled, clickable prototype and share its link with 2 FHG members for feedback.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app10"><span>My screens use brand colour and text styles</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app11"><span>Every button and tab in my prototype works</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app12"><span>I tested the prototype on my phone</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app13"><span>I collected feedback from 2 people</span></label></li>
+</ul>
+<h3 id="day-5-preparing-your-app-s-data-in-google-sheets">Day 5: Preparing your app's data in Google Sheets</h3>
+<p><strong>Goal:</strong> build the database your app will use.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>Glide uses a <strong>Google Sheet</strong> (or its own tables) as the app's <strong>database</strong>.</li>
+<li>Each <strong>tab</strong> in the sheet is a <strong>table</strong>. Each <strong>row</strong> is one item. Each <strong>column</strong> is one detail about it.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Create a Google Sheet called "[Business] app data".</li>
+<li>Tab 1, rename it <strong>Services</strong>. Add columns: <strong>Name, Description, Price, Image, Duration</strong>. Add 6 services. For <strong>Image</strong>, paste an image link (for example from your Drive images shared as "Anyone with the link", or links your trainer provides).</li>
+<li>Tab 2, rename it <strong>Bookings</strong>. Add columns: <strong>Service, Date, Time, Customer name, Customer email, Phone, Notes, Status</strong>. Leave it empty except the header row.</li>
+<li>Tab 3, rename it <strong>Business</strong>. Add: <strong>Name, WhatsApp, Address, Opening hours, Logo</strong>, with one row of your business details.</li>
+<li>Check spelling and make sure there are no empty rows between data.</li>
+</ol>
+<p><strong>Practice task:</strong> finish your data sheet and post your Figma prototype link in the FHG group as your weekly task.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app14"><span>My Sheet has Services, Bookings and Business tabs</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app15"><span>Services has 6 complete rows with images</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app16"><span>Bookings has all the columns ready</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app17"><span>I posted my prototype link</span></label></li>
+</ul>
+<h2 id="week-2-building-the-app-in-glide">Week 2: Building the app in Glide</h2>
+<h3 id="day-6-creating-the-app-in-glide">Day 6: Creating the app in Glide</h3>
+<p><strong>Goal:</strong> turn your Google Sheet into a working app.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Go to <strong>glideapps.com</strong> and sign up with Google.</li>
+<li>Create a <strong>new app</strong> and choose <strong>Google Sheets</strong> as the data source. Select your "[Business] app data" Sheet.</li>
+<li>Glide builds a first version. Look at the three areas: <strong>Layout</strong> (screens), <strong>Data</strong> (your tables) and <strong>Settings</strong>.</li>
+<li>In <strong>Data</strong>, check that Glide found all 3 tables and that the <strong>Image</strong> and <strong>Price</strong> columns have the right types.</li>
+<li>In <strong>Layout</strong>, look at the <strong>tabs</strong> at the bottom. Rename or create tabs so you have <strong>Services</strong>, <strong>My bookings</strong> and <strong>Contact</strong>.</li>
+<li>Open <strong>Settings &gt; Appearance</strong> (or <strong>Design</strong>) and set your brand colour, app name and icon (your logo).</li>
+<li>Use the phone preview on the right to click around.</li>
+</ol>
+<p><strong>Practice task:</strong> write down 3 differences between your Figma design and the first Glide version.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app18"><span>My Glide app is connected to my Google Sheet</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app19"><span>It has Services, My bookings and Contact tabs</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app20"><span>It uses my brand colour, name and icon</span></label></li>
+</ul>
+<h3 id="day-7-services-list-and-details-screens">Day 7: Services list and details screens</h3>
+<p><strong>Goal:</strong> make the Services screens look like your design.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open the <strong>Services</strong> tab. Select the main <strong>collection</strong> component (the list).</li>
+<li>Change its style to <strong>Cards</strong> or <strong>List</strong>, whichever matches your Figma design.</li>
+<li>Set the <strong>title</strong> to Name, <strong>description</strong> to Price, and <strong>image</strong> to Image.</li>
+<li>Click one service in the preview to open its <strong>details screen</strong>.</li>
+<li>On the details screen, show the big image, name, price, duration and description. Remove components you do not need.</li>
+<li>Add a <strong>title</strong> or <strong>hint</strong> text at the top of the Services tab, for example "Choose a service to book".</li>
+<li>Make sure the order and spacing look clean in the phone preview.</li>
+</ol>
+<p><strong>Practice task:</strong> compare your Services screens with your Figma design and make them as close as possible.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app21"><span>The Services list shows image, name and price</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app22"><span>Tapping a service opens a clean details screen</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app23"><span>It looks close to my Figma design</span></label></li>
+</ul>
+<h3 id="day-8-the-booking-form">Day 8: The booking form</h3>
+<p><strong>Goal:</strong> let customers book a service, and save each booking in the Bookings table.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>On the <strong>service details</strong> screen, add a <strong>Button</strong> labelled <strong>Book this service</strong>.</li>
+<li>Set its action to <strong>Show form screen</strong> (or <strong>Add row</strong>) for the <strong>Bookings</strong> table.</li>
+<li>In the form, add fields:<ul>
+<li><strong>Service:</strong> set it automatically to the current service's Name (not typed by the user)</li>
+<li><strong>Date:</strong> a date picker</li>
+<li><strong>Time:</strong> a choice component with your available times (for example 10:00, 12:00, 14:00, 16:00)</li>
+<li><strong>Phone</strong> and <strong>Notes:</strong> text entry</li>
+<li><strong>Status:</strong> set automatically to "New"</li>
+</ul>
+</li>
+<li>Make Date, Time and Phone <strong>required</strong>.</li>
+<li>Add a <strong>confirmation</strong>: after submitting, show a message like "Booking received! We will confirm on WhatsApp."</li>
+<li>Test it in the preview: book 3 services and check that 3 new rows appear in your <strong>Bookings</strong> sheet.</li>
+</ol>
+<p><strong>Practice task:</strong> book 5 test bookings with different dates and times and check them in the Sheet.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app24"><span>The Book button opens a form for the right service</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app25"><span>Required fields cannot be left empty</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app26"><span>Every booking is saved as a new row in Bookings</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app27"><span>The user sees a confirmation message</span></label></li>
+</ul>
+<h3 id="day-9-sign-in-and-my-bookings">Day 9: Sign-in and "My bookings"</h3>
+<p><strong>Goal:</strong> make users sign in so each person sees only their own bookings.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>In <strong>Settings &gt; Privacy</strong> (or <strong>Sign-in</strong>), turn on <strong>sign-in with email</strong>. Glide sends the user a code to sign in.</li>
+<li>In the booking form, set <strong>Customer email</strong> automatically to the <strong>signed-in user's email</strong>, and <strong>Customer name</strong> from the user's profile or a form field.</li>
+<li>Open the <strong>My bookings</strong> tab. Add a <strong>collection</strong> of the <strong>Bookings</strong> table.</li>
+<li>Add a <strong>filter</strong> to the collection: <strong>Customer email is the signed-in user's email</strong>. Now each user sees only their own bookings.</li>
+<li>Show Service, Date, Time and Status in the list.</li>
+<li>Test it: sign in with one email and make a booking, then sign in with a different email. The second user must <strong>not</strong> see the first user's booking.</li>
+<li>Ask your trainer about <strong>row owners</strong>: a stronger privacy setting in Glide that keeps other users' data off their phones completely. Use it if your plan allows.</li>
+</ol>
+<p><strong>Practice task:</strong> test with 2 different emails and take screenshots proving each user sees only their own bookings.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app28"><span>Users must sign in with email</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app29"><span>Bookings save the signed-in user's email automatically</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app30"><span>My bookings shows only that user's bookings</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app31"><span>I tested with 2 different users</span></label></li>
+</ul>
+<h3 id="day-10-contact-screen-polish-and-testing-on-a-phone">Day 10: Contact screen, polish and testing on a phone</h3>
+<p><strong>Goal:</strong> finish the no-code app and use it on a real phone.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Build the <strong>Contact</strong> tab from your <strong>Business</strong> table: logo, address, opening hours, and a <strong>WhatsApp button</strong> (an action that opens WhatsApp with your number) and a <strong>call button</strong>.</li>
+<li>Go through every screen and fix: spelling, spacing, image sizes and button labels.</li>
+<li>Click <strong>Publish</strong>. Glide gives you a <strong>link</strong> and a <strong>QR code</strong>.</li>
+<li>Open the link on your phone. Use your browser's <strong>Add to Home Screen</strong> option so the app has its own icon.</li>
+<li>Do a full test: sign in, book a service, check My bookings, tap WhatsApp.</li>
+<li>Ask 3 FHG members to install and test it, and to send you anything confusing.</li>
+</ol>
+<p><strong>Practice task:</strong> fix all feedback and post your app link and QR code in the FHG group as your weekly task.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app32"><span>The Contact tab has a working WhatsApp button</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app33"><span>My app is published and installed on my phone's home screen</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app34"><span>3 people tested it and I fixed their feedback</span></label></li>
+</ul>
+<h2 id="week-3-code-basics-and-finishing">Week 3: Code basics and finishing</h2>
+<h3 id="day-11-dart-basics-in-dartpad">Day 11: Dart basics in DartPad</h3>
+<p><strong>Goal:</strong> understand the basics of Dart, the language used by Flutter.</p>
+<p><strong>What you need to know</strong></p>
+<div class="fhg-tw"><table class="narrow">
+<thead>
+<tr>
+<th>Idea</th>
+<th>What it means</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variable</td>
+<td>A named box that stores a value</td>
+<td><code>var name = 'Amaka';</code></td>
+</tr>
+<tr>
+<td>String</td>
+<td>Text, inside quotes</td>
+<td><code>'Sweet Crumbs'</code></td>
+</tr>
+<tr>
+<td>Number</td>
+<td><code>int</code> (whole) or <code>double</code> (decimal)</td>
+<td><code>int price = 25000;</code></td>
+</tr>
+<tr>
+<td>List</td>
+<td>Many values in order</td>
+<td><code>var cakes = ['Chocolate', 'Vanilla'];</code></td>
+</tr>
+<tr>
+<td>If</td>
+<td>Do something only when a condition is true</td>
+<td><code>if (price &gt; 20000) { ... }</code></td>
+</tr>
+<tr>
+<td>Function</td>
+<td>A named set of steps you can reuse</td>
+<td><code>void greet() { ... }</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Go to <strong>dartpad.dev</strong>. You will see code on the left and the result (console) on the right.</li>
+<li>Delete the example code and type this (type it yourself):</li>
+</ol>
+<pre><code>void main() {
+  var business = 'Sweet Crumbs';
+  int price = 25000;
+  var services = ['Birthday cake', 'Cupcakes', 'Banana bread'];
+
+  print('Welcome to $business');
+  print('We have ${services.length} services');
+
+  for (var s in services) {
+    print('- $s');
+  }
+
+  if (price &gt; 20000) {
+    print('This is a premium cake');
+  } else {
+    print('This is a regular cake');
+  }
+
+  greet('Amaka');
+}
+
+void greet(String customer) {
+  print('Hello $customer, thanks for booking!');
+}
+</code></pre>
+<ol start="3">
+<li>Click <strong>Run</strong> and read the result.</li>
+<li>Change the values (business name, price, services) and run again.</li>
+<li>Add a new service to the list and a new function <code>showPrice(int amount)</code> that prints "Price: [amount]".</li>
+<li>Make a mistake on purpose (remove a semicolon <code>;</code>) and read the error. Then fix it.</li>
+</ol>
+<p><strong>Practice task:</strong> write a short program that stores 5 services with prices in two lists and prints each service with its price.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app35"><span>I can create variables, strings, numbers and lists</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app36"><span>I can use a for loop, an if statement and a function</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app37"><span>I can read an error message and fix the mistake</span></label></li>
+</ul>
+<h3 id="day-12-flutter-basics-widgets">Day 12: Flutter basics: widgets</h3>
+<p><strong>Goal:</strong> understand how Flutter builds screens from widgets.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>In Flutter, <strong>everything on the screen is a widget</strong>: text, buttons, images, lists and the screen itself.</li>
+<li>Widgets go <strong>inside</strong> other widgets, like boxes inside boxes:<ul>
+<li><strong>MaterialApp:</strong> the whole app</li>
+<li><strong>Scaffold:</strong> one screen, with an <strong>AppBar</strong> (top bar) and a <strong>body</strong></li>
+<li><strong>Column:</strong> puts widgets on top of each other; <strong>Row</strong> puts them side by side</li>
+<li><strong>Text</strong>, <strong>ElevatedButton</strong>, <strong>Image</strong>, <strong>Card</strong>, <strong>ListView</strong></li>
+</ul>
+</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>In <strong>DartPad</strong>, make sure the editor is set to a <strong>Flutter</strong> project (open the samples or new-project menu and choose Flutter if needed).</li>
+<li>Type this code and click <strong>Run</strong>:</li>
+</ol>
+<pre><code>import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        appBar: AppBar(title: const Text('Sweet Crumbs')),
+        body: Column(
+          children: [
+            const SizedBox(height: 24),
+            const Text('Fresh cakes every morning', style: TextStyle(fontSize: 22)),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {},
+              child: const Text('Book now'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+</code></pre>
+<ol start="3">
+<li>Change the title and text to your business. Run again.</li>
+<li>Add another <code>Text</code> and another <code>ElevatedButton</code> inside the <code>Column</code>.</li>
+<li>Wrap the Column's children in <code>Center</code> or add <code>crossAxisAlignment: CrossAxisAlignment.center</code> and see what changes.</li>
+<li>If you get an error, copy it to your AI assistant and ask: "Explain this Flutter error in simple words and tell me how to fix it." Then fix it yourself.</li>
+</ol>
+<p><strong>Practice task:</strong> build a simple welcome screen for your business with a title, 2 lines of text and 2 buttons.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app38"><span>I understand MaterialApp, Scaffold, AppBar, Column and Text</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app39"><span>I can add and change widgets and run the app</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app40"><span>I used AI to understand an error, then fixed it myself</span></label></li>
+</ul>
+<h3 id="day-13-rebuilding-one-app-screen-in-flutter">Day 13: Rebuilding one app screen in Flutter</h3>
+<p><strong>Goal:</strong> rebuild your Services screen in real code.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>In DartPad (Flutter), type this code:</li>
+</ol>
+<pre><code>import 'package:flutter/material.dart';
+
+void main() =&gt; runApp(const MyApp());
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(colorSchemeSeed: const Color(0xFF7139E8)),
+      home: const ServicesScreen(),
+    );
+  }
+}
+
+class ServicesScreen extends StatelessWidget {
+  const ServicesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final services = [
+      {'name': 'Birthday cake', 'price': '25,000'},
+      {'name': 'Cupcakes (box of 12)', 'price': '12,000'},
+      {'name': 'Banana bread', 'price': '6,000'},
+    ];
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('Our services')),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          for (final s in services)
+            Card(
+              child: ListTile(
+                title: Text(s['name']!),
+                subtitle: Text('Price: ${s['price']}'),
+                trailing: ElevatedButton(
+                  onPressed: () {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(content: Text('You chose ${s['name']}')),
+                    );
+                  },
+                  child: const Text('Book'),
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+</code></pre>
+<ol start="2">
+<li>Click <strong>Run</strong>. Tap a <strong>Book</strong> button and see the message at the bottom.</li>
+<li>Change the colour code in <code>colorSchemeSeed</code> to your brand colour (keep the <code>0xFF</code> at the start, then your 6-character colour code).</li>
+<li>Replace the services with your 6 real services and prices from your Google Sheet.</li>
+<li>Add a <code>leading: const Icon(Icons.cake)</code> line inside <code>ListTile</code> (choose an icon that fits your business, for example <code>Icons.fitness_center</code> or <code>Icons.phone_android</code>).</li>
+<li>Take a screenshot of your Flutter screen next to the same screen in Glide.</li>
+</ol>
+<p><strong>Practice task:</strong> finish the Flutter Services screen with your brand colour, real services and icons.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app41"><span>My Flutter screen shows my real services in cards</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app42"><span>It uses my brand colour and an icon</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app43"><span>The Book buttons show a message</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app44"><span>I have a side-by-side screenshot with the Glide version</span></label></li>
+</ul>
+<h3 id="day-14-testing-fixing-bugs-and-sharing-apps">Day 14: Testing, fixing bugs and sharing apps</h3>
+<p><strong>Goal:</strong> test like a professional and know how apps reach users.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>A <strong>bug</strong> is anything that does not work as expected.</li>
+<li>A <strong>test plan</strong> is a list of things to check, with the expected result.</li>
+<li>Ways to share apps:<ul>
+<li><strong>Web apps (Glide):</strong> share the link or QR code; users add it to their home screen</li>
+<li><strong>Google Play Store:</strong> needs a Google Play developer account (a one-time fee) and an app built for Android (for example with Flutter or FlutterFlow)</li>
+<li><strong>Apple App Store:</strong> needs an Apple Developer account (a yearly fee) and an app built for iPhone</li>
+</ul>
+</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Write a <strong>test plan</strong> in a Google Sheet with columns: <strong>Test, Steps, Expected result, Actual result, Pass/Fail</strong>. Include at least 10 tests, for example:<ul>
+<li>Sign in with a new email</li>
+<li>Book a service without a phone number (should be blocked)</li>
+<li>Book a service with all details (should appear in My bookings)</li>
+<li>A second user cannot see the first user's bookings</li>
+<li>WhatsApp button opens the right number</li>
+</ul>
+</li>
+<li>Run every test on your phone and fill in the results.</li>
+<li>Fix every <strong>Fail</strong> in Glide, then test it again.</li>
+<li>Ask someone <strong>outside FHG</strong> (a friend or family member) to book a service without your help. Watch silently and note where they hesitate.</li>
+<li>Fix what confused them.</li>
+</ol>
+<p><strong>Practice task:</strong> finish your test plan with all tests passing.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app45"><span>My test plan has 10+ tests with results</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app46"><span>All tests pass after my fixes</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app47"><span>Someone outside FHG booked a service without help</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app48"><span>I can explain how apps get to the Play Store and App Store</span></label></li>
+</ul>
+<h3 id="day-15-finish-and-present-your-module-project">Day 15: Finish and present your module project</h3>
+<p><strong>Goal:</strong> complete your module project and get it approved.</p>
+<p><strong>Your module project must include</strong></p>
+<ol>
+<li>Your Figma design and clickable prototype</li>
+<li>Your working Glide booking app (published link and QR code), with sign-in and My bookings</li>
+<li>Your Flutter Services screen (DartPad code and screenshot)</li>
+<li>Your completed test plan</li>
+</ol>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Run your test plan one last time.</li>
+<li>Record a 1 to 2 minute screen video of the app on your phone: sign in, browse, book, check My bookings, tap WhatsApp.</li>
+<li>Put everything in a Drive folder called "App – [business name]".</li>
+<li>Make a portfolio image in Canva showing 3 app screens on phones, titled "Booking app for [business name]".</li>
+<li>Share the folder in the FHG group. Make the changes your trainer asks for and save the final version in your Portfolio folder.</li>
+</ol>
+<p><strong>Check yourself (programme skills complete)</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="app49"><span>My app runs on a real phone without crashing</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app50"><span>Someone outside FHG can use it without my help</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app51"><span>My trainer has approved the app</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="app52"><span>My portfolio now has a project from every skill</span></label></li>
+</ul>
+<p><strong>Congratulations: you have finished all seven skills.</strong> Go back to the training guide's "Earning with your skills" section and make sure every skill has a gig on your freelancing profiles.</p>
+<h2 id="keep-learning-free">Keep learning (free)</h2>
+<ul>
+<li><strong>Glide University</strong> (glideapps.com/university or the Glide docs): free lessons on every Glide feature.</li>
+<li><strong>Flutter docs</strong> (docs.flutter.dev) and <strong>Flutter's official YouTube channel</strong>: the "Widget of the Week" videos are short and easy.</li>
+<li><strong>FlutterFlow University</strong> on YouTube: when you are ready to build native apps without much code.</li>
+</ul><div class="fhg-foot"><a href="index.html">← Back to the training guide</a></div></div><script>
+(function(){var st={};try{st=JSON.parse(localStorage.getItem("fhg-ticks")||"{}")}catch(e){}
+document.querySelectorAll("#fhg-content input[data-k]").forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener("change",function(){st[b.dataset.k]=b.checked;try{localStorage.setItem("fhg-ticks",JSON.stringify(st))}catch(e){}})});})();
+</script></div></body></html>

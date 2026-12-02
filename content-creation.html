@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phase 4: Content Creation · FHG</title></head>
+<body style="margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div id="fhg-guide"><style>
+#fhg-guide{--p:#7139E8;--lp:#F3EDFF;--dp:#20143A;color:#2a2340;font-size:16px;line-height:1.65;max-width:860px;margin:0 auto;padding:24px 16px 60px;box-sizing:border-box}
+#fhg-guide *{box-sizing:border-box}
+#fhg-guide .fhg-hero{background:var(--dp);color:#fff;border-radius:16px;padding:28px 24px;margin-bottom:28px}
+#fhg-guide .fhg-hero small{color:#cdbcff;letter-spacing:.08em;text-transform:uppercase;font-weight:600;font-size:12px}
+#fhg-guide .fhg-hero h1{color:#fff;margin:6px 0 4px;font-size:28px;line-height:1.25}
+#fhg-guide .fhg-hero p{margin:0;color:#e6ddff}
+#fhg-guide .fhg-gate{background:#fff;border:1px solid #e7defc;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 8px 28px rgba(32,20,58,.06)}
+#fhg-guide .fhg-gate h2{margin:0 0 6px;color:var(--dp);font-size:20px;border:0;padding:0}
+#fhg-guide .fhg-gate p{margin:0 0 18px;color:#5b5470;font-size:15px}
+#fhg-guide .fhg-gate form{display:flex;gap:10px;max-width:420px;margin:0 auto;flex-wrap:wrap}
+#fhg-guide .fhg-gate input{flex:1 1 200px;padding:12px 14px;border:1px solid #d6c8fb;border-radius:10px;font-size:16px;outline:none}
+#fhg-guide .fhg-gate input:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--lp)}
+#fhg-guide .fhg-gate button{flex:1 1 120px;background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;font-weight:600;cursor:pointer}
+#fhg-guide .fhg-err{color:#c0262d;font-size:14px;min-height:20px;margin-top:10px}
+#fhg-guide h2{color:var(--dp);font-size:22px;margin:40px 0 12px;padding-top:16px;border-top:2px solid var(--lp)}
+#fhg-guide #fhg-content>h2:first-child{border-top:0;margin-top:0;padding-top:0}
+#fhg-guide strong{color:var(--dp)}
+#fhg-guide .fhg-tw{overflow-x:auto;margin:14px 0 18px;border:1px solid #e7defc;border-radius:12px}
+#fhg-guide table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+#fhg-guide th{background:var(--lp);color:var(--dp);text-align:left;padding:10px 12px;font-weight:700}
+#fhg-guide td{padding:10px 12px;border-top:1px solid #eee7fd;vertical-align:top}
+#fhg-guide ul,#fhg-guide ol{padding-left:22px}
+#fhg-guide li{margin:5px 0}
+#fhg-guide li.fhg-task{list-style:none;margin-left:-22px}
+#fhg-guide li.fhg-task label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+#fhg-guide li.fhg-task input{width:18px;height:18px;margin-top:4px;accent-color:var(--p);flex:0 0 auto}
+#fhg-guide li.fhg-task input:checked+span{color:#8a84a0;text-decoration:line-through}
+#fhg-guide .fhg-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:10px;flex-wrap:wrap}
+#fhg-guide .fhg-bar span{font-size:14px;color:#5b5470}
+#fhg-guide .fhg-bar button{background:none;border:1px solid #d6c8fb;color:var(--p);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+@media(max-width:600px){#fhg-guide .fhg-hero h1{font-size:23px}}
+
+#fhg-guide a{color:var(--p)}
+#fhg-guide .fhg-btn{display:inline-block;background:var(--p);color:#fff !important;text-decoration:none;font-weight:600;border-radius:10px;padding:11px 18px;margin:6px 0 10px}
+#fhg-guide .fhg-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 22px;font-size:15px}
+#fhg-guide .fhg-nav a{text-decoration:none;font-weight:600}
+#fhg-guide .fhg-toc{background:var(--lp);border-radius:12px;padding:14px 18px;margin:0 0 24px}
+#fhg-guide .fhg-toc b{color:var(--dp)}
+#fhg-guide .fhg-toc ol{margin:8px 0 0;padding-left:20px}
+#fhg-guide table.narrow{min-width:0}
+#fhg-guide pre{background:#F8F5FF;border:1px solid #e7defc;border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:15px;line-height:1.7;margin:8px 0 16px}
+#fhg-guide pre code{font-family:ui-monospace,Menlo,Consolas,monospace;color:#20143A;white-space:pre;font-size:14px}
+#fhg-guide h3{color:var(--dp);font-size:18px;margin:28px 0 8px}
+#fhg-guide .fhg-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:2px solid var(--lp)}
+</style>
+<div class="fhg-hero"><small>FHG · Phase 4 · 2 weeks</small><h1>Phase 4: Content Creation</h1><p>Write content and make short videos that attract and convince customers.</p></div>
+<div class="fhg-nav"><a href="index.html">← Back to the training guide</a><a href="social-media-marketing.html">Next: Phase 5: Social Media Marketing →</a></div><div id="fhg-content"><div class="fhg-toc"><b>In this course</b><ol><li><a href="#day-1-what-content-is-and-who-it-is-for">Day 1: What content is, and who it is for</a></li><li><a href="#day-2-using-ai-and-editing-tools-the-right-way">Day 2: Using AI and editing tools the right way</a></li><li><a href="#day-3-website-copy-and-product-descriptions">Day 3: Website copy and product descriptions</a></li><li><a href="#day-4-writing-a-blog-post">Day 4: Writing a blog post</a></li><li><a href="#day-5-social-media-captions-and-hooks">Day 5: Social media captions and hooks</a></li><li><a href="#day-6-planning-short-videos">Day 6: Planning short videos</a></li><li><a href="#day-7-filming-with-your-phone">Day 7: Filming with your phone</a></li><li><a href="#day-8-editing-in-capcut">Day 8: Editing in CapCut</a></li><li><a href="#day-9-more-videos-and-repurposing">Day 9: More videos and repurposing</a></li><li><a href="#day-10-finish-and-present-your-module-project">Day 10: Finish and present your module project</a></li></ol></div><h2 id="how-this-course-works">How this course works</h2>
+<p>This course takes <strong>10 training days (2 weeks)</strong>: Week 1 is <strong>writing</strong>, Week 2 is <strong>short videos</strong>.</p>
+<p>Every day: <strong>learn</strong> (about 1 hour), <strong>practise</strong> (about 2 hours), <strong>check yourself</strong>, and <strong>save your work</strong> in Google Drive under "FHG Training &gt; 4 Content creation".</p>
+<p><strong>What you need:</strong> a laptop, a smartphone with a working camera, your AI assistant (ChatGPT or Claude), a free <strong>Grammarly</strong> account (grammarly.com), the free <strong>CapCut</strong> app on your phone (or CapCut on your laptop), and Canva. Keep using the <strong>same business</strong> from earlier phases.</p>
+<p><strong>The AI rule:</strong> AI can give you ideas, outlines and first drafts. You must always <strong>edit the result in your own voice</strong>, check every fact, and make it fit the business. Clients pay for content that sounds human and true.</p>
+<h2 id="week-1-writing-content">Week 1: Writing content</h2>
+<h3 id="day-1-what-content-is-and-who-it-is-for">Day 1: What content is, and who it is for</h3>
+<p><strong>Goal:</strong> understand content and plan what your business should talk about.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li><strong>Content</strong> is anything a business shares to attract, teach or convince people: posts, captions, blog articles, website text, emails and videos.</li>
+<li>Good content is <strong>for the customer</strong>, not about the business. It answers their questions, solves their problems or entertains them.</li>
+<li><strong>Content pillars</strong> are the 3 to 5 main topics a business always talks about. For a bakery: 1) our cakes, 2) baking tips, 3) celebrations and gift ideas, 4) behind the scenes.</li>
+<li><strong>Brand voice</strong> is how the business sounds: friendly, expert, funny, calm or bold. It should match the personality words from your brand kit.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>In a Google Doc called "Content plan", describe your <strong>ideal customer</strong> in 5 lines: age, location, what they want, what worries them, and where they spend time online.</li>
+<li>List <strong>10 questions</strong> this customer often asks (for example: "How early should I order a birthday cake?").</li>
+<li>Choose <strong>4 content pillars</strong> for your business.</li>
+<li>Write your <strong>brand voice</strong> in 3 words and give one example sentence in that voice.</li>
+<li>Under each pillar, write 5 content ideas (20 in total). Use your customer questions to help.</li>
+</ol>
+<p><strong>Practice task:</strong> finish your content plan with customer profile, 10 questions, 4 pillars, brand voice and 20 ideas.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con1"><span>I can explain content, content pillars and brand voice</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con2"><span>My customer profile and 10 questions are written</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con3"><span>I have 4 pillars and 20 content ideas</span></label></li>
+</ul>
+<h3 id="day-2-using-ai-and-editing-tools-the-right-way">Day 2: Using AI and editing tools the right way</h3>
+<p><strong>Goal:</strong> use AI to work faster while keeping your writing human and correct.</p>
+<p><strong>What you need to know</strong></p>
+<p>A good <strong>prompt</strong> (instruction to AI) has 4 parts:</p>
+<ol>
+<li><strong>Role:</strong> "You are a content writer for a bakery in Lagos."</li>
+<li><strong>Task:</strong> "Write 3 Instagram captions about our new red velvet cupcakes."</li>
+<li><strong>Details:</strong> "Our customers are young professionals. Our voice is warm and playful. Mention that we deliver within Lagos."</li>
+<li><strong>Format:</strong> "Each caption under 60 words, with a question at the end and 3 hashtags."</li>
+</ol>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Ask your AI assistant a lazy prompt: "Write a caption about cakes." Save the answer.</li>
+<li>Now ask a full 4-part prompt about the same topic. Compare the two answers. Write down what changed.</li>
+<li>Take the better answer and <strong>edit it</strong>: remove words that sound unnatural (for example "delve", "elevate", "indulge in a symphony of flavours"), add a real detail about your business, and make it sound like your brand voice.</li>
+<li>Paste your edited text into <strong>Grammarly</strong> (sign up free with Google) and fix spelling and grammar mistakes.</li>
+<li>Read it out loud. If you would not say it to a customer face to face, rewrite it.</li>
+</ol>
+<p><strong>Practice task:</strong> write 3 prompts for 3 different content pieces from your plan. Save each AI answer and your edited version side by side, and highlight what you changed.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con4"><span>I can write a 4-part prompt</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con5"><span>I edited AI text so it sounds human and fits the brand</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con6"><span>I used Grammarly to check my writing</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con7"><span>My 3 before-and-after examples are saved</span></label></li>
+</ul>
+<h3 id="day-3-website-copy-and-product-descriptions">Day 3: Website copy and product descriptions</h3>
+<p><strong>Goal:</strong> write text that helps people decide to buy.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li><strong>Copy</strong> means text that sells. People scan, so use short sentences and clear headings.</li>
+<li>Lead with <strong>benefits</strong> (what the customer gets), then add <strong>features</strong> (facts about the product).<ul>
+<li>Feature: "8-inch chocolate cake with ganache"</li>
+<li>Benefit: "Enough for 12 guests, and rich enough to be the star of the party"</li>
+</ul>
+</li>
+<li>A simple product description formula:<ol>
+<li>One sentence with the main benefit</li>
+<li>3 to 5 bullet points with key details (size, materials or ingredients, delivery)</li>
+<li>One sentence that removes a worry (freshness, returns, delivery time)</li>
+</ol>
+</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Rewrite your website's <strong>hero headline</strong> 5 different ways. Choose the clearest one.</li>
+<li>Rewrite your <strong>About</strong> page in under 150 words: who you are, what you do, why customers can trust you.</li>
+<li>Write <strong>5 product descriptions</strong> using the formula above.</li>
+<li>Check each one: does the first sentence say why a customer should care?</li>
+<li>Update your Wix site or Shopify store with the new text.</li>
+</ol>
+<p><strong>Practice task:</strong> finish 5 product descriptions, the new About text and the new headline, and update your site.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con8"><span>I can explain the difference between features and benefits</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con9"><span>My 5 product descriptions follow the formula</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con10"><span>My site has the improved text</span></label></li>
+</ul>
+<h3 id="day-4-writing-a-blog-post">Day 4: Writing a blog post</h3>
+<p><strong>Goal:</strong> write a helpful blog post (600+ words) that can bring visitors from Google.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Pick one customer question from Day 1 as your topic (for example "How to choose the right birthday cake size").</li>
+<li>Choose a <strong>keyword</strong>: the words people would type into Google (for example "birthday cake size guide"). Type it into Google and look at the top 3 results. Note what they cover.</li>
+<li>Write an <strong>outline</strong>:<ul>
+<li>Title (include the keyword)</li>
+<li>Introduction (2 or 3 sentences: the problem and what the reader will learn)</li>
+<li>3 to 5 sections with headings (H2)</li>
+<li>Conclusion with a call to action ("Order your cake on WhatsApp")</li>
+</ul>
+</li>
+<li>Write each section in short paragraphs. Use examples, numbers and simple lists.</li>
+<li>Use the keyword in the title, the first paragraph and one heading. Do not repeat it unnaturally.</li>
+<li>Check it in Grammarly and read it out loud.</li>
+<li>Create a cover image in Canva (Blog Banner size).</li>
+<li>If your Wix or WordPress site has a blog, publish it there.</li>
+</ol>
+<p><strong>Practice task:</strong> finish and publish (or save) your 600+ word blog post with a cover image.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con11"><span>My post answers a real customer question</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con12"><span>It has a title, introduction, headings, conclusion and call to action</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con13"><span>It is 600+ words and easy to read</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con14"><span>The keyword appears naturally in the right places</span></label></li>
+</ul>
+<h3 id="day-5-social-media-captions-and-hooks">Day 5: Social media captions and hooks</h3>
+<p><strong>Goal:</strong> write captions that stop the scroll and get people to act.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>The <strong>hook</strong> is the first line. On most apps, people only see it before tapping "more". It must make them want to keep reading.</li>
+<li>Hook ideas that work:<ul>
+<li>A question: "Ordering a cake for 20 people? Read this first."</li>
+<li>A number: "3 mistakes people make when ordering birthday cakes"</li>
+<li>A bold statement: "Your cake should arrive one hour before the party, not one minute."</li>
+<li>A story start: "Last Saturday, a customer called us in tears…"</li>
+</ul>
+</li>
+<li><strong>Caption structure:</strong> hook → value (tip, story or details) → call to action ("Comment CAKE", "Send us a WhatsApp", "Save this for later") → 3 to 5 relevant hashtags.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Write 10 hooks for your business using the 4 hook types above.</li>
+<li>Choose your 10 posts from Graphic design (Day 5). Write a caption for each one using the caption structure.</li>
+<li>Make every call to action clear and different where possible.</li>
+<li>Add 3 to 5 hashtags: one or two big ones (#cake), and smaller, specific ones (#lagoscakes, #birthdaycakeslagos).</li>
+<li>Check spelling in Grammarly.</li>
+</ol>
+<p><strong>Practice task:</strong> finish 10 captions and post them with their matching designs in the FHG group as your weekly task.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con15"><span>Every caption starts with a strong hook</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con16"><span>Every caption has value and a call to action</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con17"><span>Hashtags are relevant, not random</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con18"><span>I submitted 10 captions with designs</span></label></li>
+</ul>
+<h2 id="week-2-short-videos">Week 2: Short videos</h2>
+<h3 id="day-6-planning-short-videos">Day 6: Planning short videos</h3>
+<p><strong>Goal:</strong> plan videos that keep people watching.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>Short videos (TikTok, Instagram Reels, YouTube Shorts, WhatsApp status) are usually <strong>15 to 60 seconds</strong>, filmed <strong>vertically (9:16)</strong>.</li>
+<li>The first <strong>2 seconds</strong> decide if people keep watching. Start with the hook, not a logo or "Hi guys".</li>
+<li>Easy video types for businesses:<ul>
+<li><strong>Product showcase:</strong> show the product from different angles</li>
+<li><strong>How it is made / behind the scenes</strong></li>
+<li><strong>Quick tip or tutorial</strong></li>
+<li><strong>Before and after</strong></li>
+<li><strong>Answering a customer question</strong></li>
+</ul>
+</li>
+<li><strong>Script structure:</strong> Hook (0–3 s) → Value (3–25 s) → Call to action (last 3–5 s).</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Choose 5 video ideas from your content plan, one of each type above.</li>
+<li>For each video, write a short <strong>script</strong> in a table: Time, What we see (the shot), What we hear or read (voice or on-screen text).</li>
+<li>Example for a product showcase:</li>
+</ol>
+<div class="fhg-tw"><table class="narrow">
+<thead>
+<tr>
+<th>Time</th>
+<th>What we see</th>
+<th>Text or voice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–3 s</td>
+<td>Close-up of knife cutting the cake</td>
+<td>"This is why people order this cake twice."</td>
+</tr>
+<tr>
+<td>3–12 s</td>
+<td>Slow turn of the cake, then a slice on a plate</td>
+<td>"Three layers of chocolate, real ganache, baked this morning."</td>
+</tr>
+<tr>
+<td>12–18 s</td>
+<td>Cake in a gift box</td>
+<td>"Delivered anywhere in Lagos."</td>
+</tr>
+<tr>
+<td>18–22 s</td>
+<td>Logo and WhatsApp number</td>
+<td>"Order on WhatsApp today."</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="4">
+<li>Write a list of every shot you need to film for all 5 videos.</li>
+</ol>
+<p><strong>Practice task:</strong> finish 5 scripts and one complete shot list.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con19"><span>Each script starts with a strong hook in the first 3 seconds</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con20"><span>Each video has a clear call to action at the end</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con21"><span>I have a shot list ready for filming</span></label></li>
+</ul>
+<h3 id="day-7-filming-with-your-phone">Day 7: Filming with your phone</h3>
+<p><strong>Goal:</strong> film clear, steady, well-lit video with only a phone.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li><strong>Light:</strong> film facing a window or outside in soft shade. Avoid strong light behind the subject.</li>
+<li><strong>Steady:</strong> use a tripod, or rest your phone on books or a table. Move slowly.</li>
+<li><strong>Sound:</strong> film in a quiet place. If you speak, stay close to the phone or use earphones with a microphone.</li>
+<li><strong>Framing:</strong> hold the phone <strong>vertically</strong>. Keep the main subject in the middle third of the screen.</li>
+<li><strong>Clean lens:</strong> wipe the camera lens before filming.</li>
+<li><strong>B-roll</strong> means extra shots (hands, close-ups, details) that make videos interesting.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Set your phone camera to <strong>1080p</strong> (or 4K) and <strong>30 fps</strong> in camera settings.</li>
+<li>Film every shot on your shot list. Film each shot <strong>3 times</strong>, and keep it 2 to 3 seconds longer than needed at the start and end.</li>
+<li>Film 10 extra <strong>B-roll</strong> clips: close-ups, hands at work, the product being opened or used.</li>
+<li>If you speak to the camera, look at the camera lens, not the screen, and smile.</li>
+<li>Watch your clips. Re-film anything dark, shaky or noisy.</li>
+<li>Upload all clips to a Drive folder called "Raw clips".</li>
+</ol>
+<p><strong>Practice task:</strong> film everything for your 5 videos.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con22"><span>My clips are vertical, bright, steady and clear</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con23"><span>I filmed each shot more than once</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con24"><span>I have 10 B-roll clips</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con25"><span>All clips are uploaded to Drive</span></label></li>
+</ul>
+<h3 id="day-8-editing-in-capcut">Day 8: Editing in CapCut</h3>
+<p><strong>Goal:</strong> edit a short, professional video with captions and music.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open <strong>CapCut</strong> and sign in (you can use Google). Tap <strong>New project</strong> and select the clips for Video 1 in order.</li>
+<li>Make sure the <strong>ratio</strong> is <strong>9:16</strong>.</li>
+<li><strong>Trim</strong> each clip: tap a clip, drag its edges to cut the slow parts. Keep only the best seconds.</li>
+<li>Use <strong>Split</strong> to cut a clip in the middle and delete the part you do not need.</li>
+<li>Add <strong>text</strong> for your hook in the first second. Make it big and easy to read, in your brand font or a similar one.</li>
+<li>Add <strong>auto captions</strong>: go to <strong>Text &gt; Auto captions</strong> (if you have voice). Check every word and fix mistakes.</li>
+<li>Add <strong>music</strong> from CapCut's library. Choose sounds that are allowed for commercial use where possible, and lower the volume so voice is clear.</li>
+<li>Add simple <strong>transitions</strong> between a few clips. Do not add one between every clip.</li>
+<li>Add a final screen with your logo and call to action.</li>
+<li><strong>Export</strong> at <strong>1080p</strong>, <strong>30 fps</strong>. Watch the final video on your phone from start to finish.</li>
+</ol>
+<p><strong>Practice task:</strong> edit Videos 1 and 2 completely.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con26"><span>The hook appears in the first 2 seconds</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con27"><span>Slow parts are cut out; the video moves quickly</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con28"><span>Captions are correct and readable</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con29"><span>Music does not cover the voice</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con30"><span>I exported at 1080p and watched it on my phone</span></label></li>
+</ul>
+<h3 id="day-9-more-videos-and-repurposing">Day 9: More videos and repurposing</h3>
+<p><strong>Goal:</strong> finish all your videos and turn one idea into many pieces of content.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li><strong>Repurposing</strong> means turning one piece of content into several. Professionals do this to save time.</li>
+<li>Example: one blog post → 3 posts (each with one tip) → 1 carousel → 1 short video → 1 email.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Edit Videos 3, 4 and 5 in CapCut using what you learned yesterday.</li>
+<li>Take your <strong>blog post</strong> from Day 4 and turn it into:<ul>
+<li><strong>3 social posts</strong>, each with one key point (design them in Canva and write captions)</li>
+<li><strong>1 carousel</strong> (5 to 7 slides) in Canva: slide 1 is the hook, the middle slides give the tips, the last slide is the call to action</li>
+<li><strong>1 short email</strong> for your Brevo list that links to the blog post</li>
+</ul>
+</li>
+<li>Save everything in a folder called "Repurposed from blog".</li>
+</ol>
+<p><strong>Practice task:</strong> finish all 5 videos and the repurposed content.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con31"><span>I have 5 finished short videos</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con32"><span>I turned my blog post into 3 posts, a carousel and an email</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con33"><span>All files are named clearly and saved in Drive</span></label></li>
+</ul>
+<h3 id="day-10-finish-and-present-your-module-project">Day 10: Finish and present your module project</h3>
+<p><strong>Goal:</strong> complete your content pack and get it approved.</p>
+<p><strong>Your module project must include (all for the same business)</strong></p>
+<ol>
+<li>1 blog post (600+ words)</li>
+<li>5 short videos (15 to 60 seconds)</li>
+<li>10 captions with their designs</li>
+<li>Your content plan (pillars, voice and ideas)</li>
+</ol>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Check every piece against the "Check yourself" lists from this course and fix what is missing.</li>
+<li>Put everything into a Drive folder called "Content pack – [business name]" with sub-folders: Blog, Videos, Captions, Plan.</li>
+<li>Make a portfolio image in Canva showing your blog cover, 3 video thumbnails and 3 posts.</li>
+<li>Share the folder link in the FHG group.</li>
+<li>Make the changes your trainer asks for and save the final version in your Portfolio folder.</li>
+</ol>
+<p><strong>Check yourself before moving to Social media marketing</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="con34"><span>I can script, film and edit a 30-second video in one day</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con35"><span>My writing reads naturally, not like raw AI text</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con36"><span>My trainer has approved my content pack</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="con37"><span>My portfolio image is saved</span></label></li>
+</ul>
+<h2 id="keep-learning-free">Keep learning (free)</h2>
+<ul>
+<li><strong>CapCut</strong> tutorials inside the app and on its official YouTube channel.</li>
+<li><strong>Google Search Central</strong> (developers.google.com/search): Google's own advice on writing helpful content.</li>
+</ul><div class="fhg-foot"><a href="index.html">← Back to the training guide</a><a href="social-media-marketing.html">Next: Phase 5: Social Media Marketing →</a></div></div><script>
+(function(){var st={};try{st=JSON.parse(localStorage.getItem("fhg-ticks")||"{}")}catch(e){}
+document.querySelectorAll("#fhg-content input[data-k]").forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener("change",function(){st[b.dataset.k]=b.checked;try{localStorage.setItem("fhg-ticks",JSON.stringify(st))}catch(e){}})});})();
+</script></div></body></html>

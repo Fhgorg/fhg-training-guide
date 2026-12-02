@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phase 6: AI Automation · FHG</title></head>
+<body style="margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div id="fhg-guide"><style>
+#fhg-guide{--p:#7139E8;--lp:#F3EDFF;--dp:#20143A;color:#2a2340;font-size:16px;line-height:1.65;max-width:860px;margin:0 auto;padding:24px 16px 60px;box-sizing:border-box}
+#fhg-guide *{box-sizing:border-box}
+#fhg-guide .fhg-hero{background:var(--dp);color:#fff;border-radius:16px;padding:28px 24px;margin-bottom:28px}
+#fhg-guide .fhg-hero small{color:#cdbcff;letter-spacing:.08em;text-transform:uppercase;font-weight:600;font-size:12px}
+#fhg-guide .fhg-hero h1{color:#fff;margin:6px 0 4px;font-size:28px;line-height:1.25}
+#fhg-guide .fhg-hero p{margin:0;color:#e6ddff}
+#fhg-guide .fhg-gate{background:#fff;border:1px solid #e7defc;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 8px 28px rgba(32,20,58,.06)}
+#fhg-guide .fhg-gate h2{margin:0 0 6px;color:var(--dp);font-size:20px;border:0;padding:0}
+#fhg-guide .fhg-gate p{margin:0 0 18px;color:#5b5470;font-size:15px}
+#fhg-guide .fhg-gate form{display:flex;gap:10px;max-width:420px;margin:0 auto;flex-wrap:wrap}
+#fhg-guide .fhg-gate input{flex:1 1 200px;padding:12px 14px;border:1px solid #d6c8fb;border-radius:10px;font-size:16px;outline:none}
+#fhg-guide .fhg-gate input:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--lp)}
+#fhg-guide .fhg-gate button{flex:1 1 120px;background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;font-weight:600;cursor:pointer}
+#fhg-guide .fhg-err{color:#c0262d;font-size:14px;min-height:20px;margin-top:10px}
+#fhg-guide h2{color:var(--dp);font-size:22px;margin:40px 0 12px;padding-top:16px;border-top:2px solid var(--lp)}
+#fhg-guide #fhg-content>h2:first-child{border-top:0;margin-top:0;padding-top:0}
+#fhg-guide strong{color:var(--dp)}
+#fhg-guide .fhg-tw{overflow-x:auto;margin:14px 0 18px;border:1px solid #e7defc;border-radius:12px}
+#fhg-guide table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+#fhg-guide th{background:var(--lp);color:var(--dp);text-align:left;padding:10px 12px;font-weight:700}
+#fhg-guide td{padding:10px 12px;border-top:1px solid #eee7fd;vertical-align:top}
+#fhg-guide ul,#fhg-guide ol{padding-left:22px}
+#fhg-guide li{margin:5px 0}
+#fhg-guide li.fhg-task{list-style:none;margin-left:-22px}
+#fhg-guide li.fhg-task label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+#fhg-guide li.fhg-task input{width:18px;height:18px;margin-top:4px;accent-color:var(--p);flex:0 0 auto}
+#fhg-guide li.fhg-task input:checked+span{color:#8a84a0;text-decoration:line-through}
+#fhg-guide .fhg-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:10px;flex-wrap:wrap}
+#fhg-guide .fhg-bar span{font-size:14px;color:#5b5470}
+#fhg-guide .fhg-bar button{background:none;border:1px solid #d6c8fb;color:var(--p);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+@media(max-width:600px){#fhg-guide .fhg-hero h1{font-size:23px}}
+
+#fhg-guide a{color:var(--p)}
+#fhg-guide .fhg-btn{display:inline-block;background:var(--p);color:#fff !important;text-decoration:none;font-weight:600;border-radius:10px;padding:11px 18px;margin:6px 0 10px}
+#fhg-guide .fhg-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 22px;font-size:15px}
+#fhg-guide .fhg-nav a{text-decoration:none;font-weight:600}
+#fhg-guide .fhg-toc{background:var(--lp);border-radius:12px;padding:14px 18px;margin:0 0 24px}
+#fhg-guide .fhg-toc b{color:var(--dp)}
+#fhg-guide .fhg-toc ol{margin:8px 0 0;padding-left:20px}
+#fhg-guide table.narrow{min-width:0}
+#fhg-guide pre{background:#F8F5FF;border:1px solid #e7defc;border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:15px;line-height:1.7;margin:8px 0 16px}
+#fhg-guide pre code{font-family:ui-monospace,Menlo,Consolas,monospace;color:#20143A;white-space:pre;font-size:14px}
+#fhg-guide h3{color:var(--dp);font-size:18px;margin:28px 0 8px}
+#fhg-guide .fhg-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:2px solid var(--lp)}
+</style>
+<div class="fhg-hero"><small>FHG · Phase 6 · 2 weeks</small><h1>Phase 6: AI Automation</h1><p>Use AI and no-code tools to make business tasks run by themselves.</p></div>
+<div class="fhg-nav"><a href="index.html">← Back to the training guide</a><a href="app-development.html">Next: Phase 7: App Development →</a></div><div id="fhg-content"><div class="fhg-toc"><b>In this course</b><ol><li><a href="#day-1-what-automation-is">Day 1: What automation is</a></li><li><a href="#day-2-prompt-writing-for-business">Day 2: Prompt writing for business</a></li><li><a href="#day-3-your-first-automation-with-zapier">Day 3: Your first automation with Zapier</a></li><li><a href="#day-4-multi-step-workflows-with-make">Day 4: Multi-step workflows with Make</a></li><li><a href="#day-5-adding-an-ai-step-to-a-workflow">Day 5: Adding an AI step to a workflow</a></li><li><a href="#day-6-instagram-dm-chatbot-with-manychat">Day 6: Instagram DM chatbot with ManyChat</a></li><li><a href="#day-7-whatsapp-automation-and-connecting-everything">Day 7: WhatsApp automation and connecting everything</a></li><li><a href="#day-8-content-scheduling-automation">Day 8: Content scheduling automation</a></li><li><a href="#day-9-testing-fixing-and-explaining-automations">Day 9: Testing, fixing and explaining automations</a></li><li><a href="#day-10-finish-and-present-your-module-project">Day 10: Finish and present your module project</a></li></ol></div><h2 id="how-this-course-works">How this course works</h2>
+<p>This course takes <strong>10 training days (2 weeks)</strong>: Week 1 is <strong>AI prompts and workflow automation</strong>, Week 2 is <strong>chatbots and putting it all together</strong>.</p>
+<p>Every day: <strong>learn</strong> (about 1 hour), <strong>practise</strong> (about 2 hours), <strong>check yourself</strong>, and <strong>save your work</strong> in Google Drive under "FHG Training &gt; 6 AI automation".</p>
+<p><strong>What you need:</strong> a laptop, your professional Gmail, your AI assistant, free accounts on <strong>Zapier</strong> (zapier.com), <strong>Make</strong> (make.com) and <strong>ManyChat</strong> (manychat.com), plus your business's Instagram account, Brevo list and Google Sheets from earlier phases.</p>
+<p><strong>Free plan limits:</strong> the free plans of these tools limit how many automations or "tasks" can run each month and which features are included. They are enough for learning. Tools also change their screens often; if a step does not match exactly, look for the closest option or ask in the FHG group.</p>
+<p><strong>Safety rule:</strong> never paste passwords, bank details or customers' private information into an AI chat. When a tool asks to connect to your Google or Instagram account, read what it will access before you allow it.</p>
+<h2 id="week-1-prompts-and-workflows">Week 1: Prompts and workflows</h2>
+<h3 id="day-1-what-automation-is">Day 1: What automation is</h3>
+<p><strong>Goal:</strong> understand automation and find tasks worth automating.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li><strong>Automation</strong> means making a task happen by itself, without a person doing it each time.</li>
+<li>Every automation has:<ul>
+<li>a <strong>trigger</strong>: the event that starts it ("a new customer fills in a form")</li>
+<li>one or more <strong>actions</strong>: what happens next ("add them to a spreadsheet", "send them an email")</li>
+</ul>
+</li>
+<li><strong>AI automation</strong> adds an AI step, for example "write a personal reply" or "summarise this message".</li>
+<li>Good tasks to automate are <strong>repeated often</strong>, <strong>boring</strong>, and <strong>follow the same steps every time</strong>.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Think about your practice business. List <strong>10 tasks</strong> someone does every week (for example: replying "what is your price?", saving new customer details, sending order confirmations, posting on social media).</li>
+<li>For each task, write how often it happens and how long it takes.</li>
+<li>Choose the <strong>5 tasks</strong> that waste the most time.</li>
+<li>For each of the 5, write the automation as a sentence: "<strong>When</strong> [trigger], <strong>then</strong> [action 1], <strong>then</strong> [action 2]."<ul>
+<li>Example: "When someone fills in the order form, then save their details in a Google Sheet, then email them a thank-you message."</li>
+</ul>
+</li>
+<li>Draw one of them as boxes and arrows on paper.</li>
+</ol>
+<p><strong>Practice task:</strong> finish your list of 5 automation ideas in When/Then sentences.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-1"><span>I can explain trigger and action in simple words</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-2"><span>I listed 10 repeated business tasks</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-3"><span>I wrote 5 automation ideas as When/Then sentences</span></label></li>
+</ul>
+<h3 id="day-2-prompt-writing-for-business">Day 2: Prompt writing for business</h3>
+<p><strong>Goal:</strong> write prompts that give useful, reliable results every time.</p>
+<p><strong>What you need to know</strong></p>
+<p>A strong business prompt has these parts:</p>
+<ol>
+<li><strong>Role:</strong> who the AI should act as</li>
+<li><strong>Context:</strong> facts about the business (name, products, prices, tone)</li>
+<li><strong>Task:</strong> exactly what to do</li>
+<li><strong>Rules:</strong> what to avoid ("do not invent prices", "under 80 words")</li>
+<li><strong>Examples:</strong> one example of a good answer, if you have it</li>
+<li><strong>Format:</strong> how the answer should look (bullet list, table, email)</li>
+</ol>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Write a <strong>business fact sheet</strong> in a Doc: business name, products and prices, delivery areas and fees, opening hours, payment methods, and 5 common questions with correct answers.</li>
+<li>Write a prompt that uses the fact sheet to answer customer questions:</li>
+</ol>
+<pre><code>You are the friendly customer assistant for Sweet Crumbs, a bakery in Lagos.
+Use ONLY the facts below. If the answer is not in the facts, say you will ask the team and reply soon.
+Keep answers under 60 words, warm and clear, and end with a question that helps the customer order.
+
+FACTS:
+[paste your fact sheet here]
+
+CUSTOMER MESSAGE:
+&quot;How much is a chocolate cake and can you deliver to Ikeja tomorrow?&quot;
+</code></pre>
+<ol start="3">
+<li>Test it with 5 different customer messages, including one question that is NOT in your facts. Check that the AI does not invent an answer.</li>
+<li>Improve the prompt until all 5 answers are correct and sound like your brand.</li>
+<li>Create a <strong>prompt library</strong> Doc with your 3 best prompts: customer replies, caption writing and a weekly report summary.</li>
+</ol>
+<p><strong>Practice task:</strong> finish your fact sheet and prompt library, with test results.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-4"><span>My prompts include role, context, task, rules and format</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-5"><span>My customer-reply prompt uses only my facts and does not invent answers</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-6"><span>My prompt library has 3 tested prompts</span></label></li>
+</ul>
+<h3 id="day-3-your-first-automation-with-zapier">Day 3: Your first automation with Zapier</h3>
+<p><strong>Goal:</strong> build an automation that emails people when they fill in a form.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Create a <strong>Google Form</strong> (forms.google.com): title "Order enquiry", with questions for <strong>Name</strong>, <strong>Email</strong>, <strong>WhatsApp number</strong> and <strong>What would you like to order?</strong> Make the email question required.</li>
+<li>In the form, open <strong>Responses</strong> and click <strong>Link to Sheets</strong> to create a Google Sheet for the answers.</li>
+<li>Go to <strong>zapier.com</strong> and sign up with Google.</li>
+<li>Click <strong>Create &gt; Zap</strong> (or <strong>+ Create</strong>).</li>
+<li><strong>Trigger:</strong> choose <strong>Google Forms</strong>, event <strong>New Form Response</strong>. Connect your Google account and select your "Order enquiry" form. Click <strong>Test trigger</strong> (submit the form once yourself first so there is a test answer).</li>
+<li><strong>Action:</strong> choose <strong>Gmail</strong>, event <strong>Send Email</strong>. Connect your Gmail.</li>
+<li>In the <strong>To</strong> field, choose the <strong>Email</strong> answer from the form. Write the subject "Thanks for your order enquiry, [Name]" by inserting the <strong>Name</strong> answer.</li>
+<li>Write a short message in the body that thanks them, repeats what they asked for (insert that answer), and says you will reply on WhatsApp soon.</li>
+<li>Click <strong>Test step</strong> and check your inbox.</li>
+<li><strong>Publish</strong> the Zap (turn it on). Fill in the form again with another email address and check that the email arrives.</li>
+</ol>
+<p><strong>Practice task:</strong> ask 2 FHG members to fill in your form and confirm they got the email.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-7"><span>I built a Google Form linked to a Google Sheet</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-8"><span>My Zap sends a personalised email for every new form answer</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-9"><span>The Zap is turned on and tested by other people</span></label></li>
+</ul>
+<h3 id="day-4-multi-step-workflows-with-make">Day 4: Multi-step workflows with Make</h3>
+<p><strong>Goal:</strong> build an automation with several steps in Make.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>In <strong>Make</strong>, an automation is called a <strong>scenario</strong>. Each step is a <strong>module</strong>, shown as a circle. Lines connect them.</li>
+<li>Make is good for workflows with many steps and conditions.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Go to <strong>make.com</strong>, sign up with Google, and click <strong>Create a new scenario</strong>.</li>
+<li>Click the big <strong>+</strong> and choose <strong>Google Sheets &gt; Watch New Rows</strong> (or <strong>Watch Rows</strong>). Connect Google and choose the Sheet from your "Order enquiry" form.</li>
+<li>Add a second module: <strong>Gmail &gt; Send an email</strong> to send a notification to <strong>yourself</strong> ("New order enquiry from [Name]: [order]"). Map the fields from the Sheet.</li>
+<li>Add a <strong>filter</strong> between the two modules (click the line between them): only continue if the <strong>order</strong> field is not empty.</li>
+<li>Add a third module: <strong>Brevo &gt; Create or update a contact</strong> (search Brevo in the module list). Connect Brevo with an <strong>API key</strong> (in Brevo: your account menu &gt; <strong>SMTP &amp; API</strong> &gt; <strong>API keys</strong>, create one and copy it). Map <strong>Email</strong> and <strong>First name</strong>, and choose your <strong>Practice list</strong>.</li>
+<li>Click <strong>Run once</strong>, then submit your Google Form. Watch each module turn green.</li>
+<li>Check: did you get the notification email? Is the person now in your Brevo list? Did your welcome automation from Email marketing start?</li>
+<li>Turn <strong>scheduling</strong> on so the scenario runs automatically (for example every 15 minutes).</li>
+</ol>
+<p><strong>Practice task:</strong> draw this scenario on paper and write one sentence for each module.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-10"><span>My scenario has a trigger, a filter and 2 actions</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-11"><span>New form answers notify me and join my Brevo list</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-12"><span>My Email marketing welcome automation starts for new contacts</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-13"><span>The scenario runs automatically</span></label></li>
+</ul>
+<h3 id="day-5-adding-an-ai-step-to-a-workflow">Day 5: Adding an AI step to a workflow</h3>
+<p><strong>Goal:</strong> make an automation that uses AI to write a personal reply.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open your Make scenario from Day 4 and <strong>clone</strong> it (copy it) so the original keeps working.</li>
+<li>Between the Google Sheets module and the Gmail module, add an <strong>AI module</strong>. Options:<ul>
+<li><strong>Google Gemini AI</strong> with a free API key from <strong>aistudio.google.com</strong> (your trainer will help you create it), or</li>
+<li>another AI module your trainer recommends.</li>
+</ul>
+</li>
+<li>In the AI module, write a prompt using your Day 2 rules, and insert the customer's <strong>Name</strong> and <strong>order</strong> from the Sheet:</li>
+</ol>
+<pre><code>You are the friendly assistant for Sweet Crumbs bakery in Lagos.
+Write a short, warm email reply (under 80 words) to a customer called {Name} who asked about: {order}.
+Thank them, confirm we received the request, and say our team will message them on WhatsApp within 2 hours.
+Do not mention prices. Sign off as &quot;The Sweet Crumbs Team&quot;.
+</code></pre>
+<ol start="4">
+<li>Change the Gmail module so it sends the AI's answer <strong>to the customer</strong> (map the AI output into the email body).</li>
+<li>Run the scenario and submit the form 3 times with different orders. Read every AI email carefully.</li>
+<li>If the AI writes anything wrong or strange, tighten the prompt's rules and test again.</li>
+</ol>
+<p><strong>Practice task:</strong> collect your 3 test emails and post a screenshot of your scenario in the FHG group as your weekly task.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-14"><span>My scenario has an AI module between the trigger and the email</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-15"><span>The AI writes a short, correct, personal reply for each customer</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-16"><span>I tested it 3 times and improved the prompt where needed</span></label></li>
+</ul>
+<h2 id="week-2-chatbots-and-complete-systems">Week 2: Chatbots and complete systems</h2>
+<h3 id="day-6-instagram-dm-chatbot-with-manychat">Day 6: Instagram DM chatbot with ManyChat</h3>
+<p><strong>Goal:</strong> build a bot that answers common questions on Instagram automatically.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li><strong>ManyChat</strong> connects to a business Instagram account and sends automatic replies in direct messages (DMs).</li>
+<li>A popular automation: someone <strong>comments a keyword</strong> (for example "MENU") on a post, and the bot sends them a DM with the menu and a link. This gets more comments and more conversations.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Go to <strong>manychat.com</strong>, sign up, and connect your business <strong>Instagram</strong> account (it must be a Business or Creator account, connected to your Facebook Page).</li>
+<li>Create a <strong>keyword automation</strong>: when someone sends a DM containing <strong>PRICE</strong>, reply with your price list and a button that opens WhatsApp or your website.</li>
+<li>Create 2 more keyword replies: <strong>DELIVERY</strong> (areas and fees) and <strong>HOURS</strong> (opening hours).</li>
+<li>Create a <strong>comment automation</strong>: when someone comments <strong>MENU</strong> on a chosen post, send them a DM with your menu link and publicly reply to the comment with "Check your DMs!".</li>
+<li>Set a <strong>default reply</strong> for messages the bot does not understand: "Thanks for your message! A team member will reply soon. Meanwhile, type PRICE, DELIVERY or HOURS."</li>
+<li>Test everything from a different Instagram account (or ask an FHG member).</li>
+</ol>
+<p><strong>Practice task:</strong> post on your business Instagram with "Comment MENU to get our menu in your DMs" and get 3 people to test it.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-17"><span>ManyChat is connected to my business Instagram</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-18"><span>3 keyword replies work (PRICE, DELIVERY, HOURS)</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-19"><span>My comment-to-DM automation works</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-20"><span>Unknown messages get a helpful default reply</span></label></li>
+</ul>
+<h3 id="day-7-whatsapp-automation-and-connecting-everything">Day 7: WhatsApp automation and connecting everything</h3>
+<p><strong>Goal:</strong> automate WhatsApp replies and link your tools into one customer journey.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open <strong>WhatsApp Business</strong> (from Social media marketing). Check that your <strong>greeting message</strong>, <strong>away message</strong> and <strong>quick replies</strong> are on and up to date.</li>
+<li>Add <strong>labels</strong> to organise chats: New customer, Order placed, Paid, Delivered. Practise labelling 3 chats.</li>
+<li>Map the full <strong>customer journey</strong> for your business on paper:<ul>
+<li>Sees a post or ad → comments MENU (ManyChat) → gets a DM with the order form link</li>
+<li>Fills in the Google Form → Make adds them to the Sheet and Brevo → AI writes a thank-you email → you get notified</li>
+<li>Brevo welcome series sends 3 emails over the next days</li>
+<li>You finish the sale on WhatsApp with quick replies and labels</li>
+</ul>
+</li>
+<li>Change your ManyChat <strong>MENU</strong> reply so its button links to your <strong>Google Form</strong>.</li>
+<li>Test the whole journey from start to finish with a new email address. Note any step that breaks.</li>
+</ol>
+<p><strong>Practice task:</strong> fix any broken step and write your customer journey as a numbered list in your Doc.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-21"><span>My WhatsApp Business greeting, away message, quick replies and labels are set</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-22"><span>My ManyChat reply links to my order form</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-23"><span>I tested the full journey from comment to welcome email</span></label></li>
+</ul>
+<h3 id="day-8-content-scheduling-automation">Day 8: Content scheduling automation</h3>
+<p><strong>Goal:</strong> automate a content task: reminders or posting from a spreadsheet.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open your <strong>30-day content calendar</strong> from Social media marketing.</li>
+<li>In Make, create a new scenario: <strong>Google Sheets &gt; Search Rows</strong> to find today's row in the calendar (filter by date), scheduled to run every morning.</li>
+<li>Add <strong>Gmail &gt; Send an email</strong> to yourself: "Today's post: [Topic] on [Platform]. Caption: [Caption]." This is your daily content reminder.</li>
+<li><strong>Extra (if your trainer approves connecting your Page):</strong> add a <strong>Facebook Pages &gt; Create a Post</strong> module that posts the caption (and image link) to your Facebook Page when the row's status is "Ready".</li>
+<li>Run it once to test, then turn scheduling on.</li>
+</ol>
+<p><strong>Practice task:</strong> let the automation run for 2 days and check that it works each morning.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-24"><span>My scenario reads today's row from my content calendar</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-25"><span>I receive a daily email with the right post</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-26"><span>(Extra) It can post to my Facebook Page</span></label></li>
+</ul>
+<h3 id="day-9-testing-fixing-and-explaining-automations">Day 9: Testing, fixing and explaining automations</h3>
+<p><strong>Goal:</strong> make your automations reliable and explain them to a business owner.</p>
+<p><strong>What you need to know</strong></p>
+<ul>
+<li>Automations break when: a form question is renamed, an account is disconnected, a free plan limit is reached, or data comes in an unexpected format.</li>
+<li>Professionals <strong>document</strong> every automation so the client knows what it does.</li>
+</ul>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open the <strong>history</strong> (Zapier: <strong>Zap history</strong>; Make: <strong>History</strong> in each scenario). Find any errors and read the error message.</li>
+<li>Practise fixing a break: rename a question in your Google Form, submit it, see the error, then remap the field and fix it.</li>
+<li>For each of your automations, write a <strong>one-page explanation</strong> for the business owner:<ul>
+<li>What it does, in one sentence</li>
+<li>Trigger and steps, in a numbered list</li>
+<li>Which accounts it uses</li>
+<li>What to do if it stops working</li>
+</ul>
+</li>
+<li><strong>Screen-record</strong> each automation working (from trigger to final result), about 1 minute each.</li>
+</ol>
+<p><strong>Practice task:</strong> finish 3 explanation pages and 3 screen recordings.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-27"><span>I can find and read errors in Zapier and Make</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-28"><span>I fixed a broken automation myself</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-29"><span>I wrote simple explanations for 3 automations</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-30"><span>I recorded each automation working</span></label></li>
+</ul>
+<h3 id="day-10-finish-and-present-your-module-project">Day 10: Finish and present your module project</h3>
+<p><strong>Goal:</strong> complete your module project and get it approved.</p>
+<p><strong>Your module project: 3 working automations for one small business</strong></p>
+<ol>
+<li><strong>Lead capture:</strong> Google Form → Sheet → Brevo → AI thank-you email → notification to you</li>
+<li><strong>Auto-reply chatbot:</strong> ManyChat Instagram keywords and comment-to-DM</li>
+<li><strong>Content scheduling:</strong> daily content reminder (or auto-posting) from your calendar</li>
+</ol>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Run each automation one last time and confirm it works.</li>
+<li>Put your explanation pages and screen recordings into a Drive folder called "Automations – [business name]".</li>
+<li>Make a portfolio image in Canva showing a simple diagram of your customer journey.</li>
+<li>Share the folder in the FHG group with a short note.</li>
+<li>Make the changes your trainer asks for and save the final version in your Portfolio folder.</li>
+</ol>
+<p><strong>Check yourself before moving to App development</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-31"><span>All 3 automations run without errors</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-32"><span>I can explain each one to a business owner in plain words</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-33"><span>My trainer has approved my recordings</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ai-34"><span>My portfolio image is saved</span></label></li>
+</ul>
+<h2 id="keep-learning-free">Keep learning (free)</h2>
+<ul>
+<li><strong>Zapier Learn</strong> (zapier.com/learn) and <strong>Make Academy</strong> (academy.make.com): free lessons for each tool.</li>
+<li><strong>ManyChat</strong> help centre and templates: ready-made automations you can study.</li>
+</ul><div class="fhg-foot"><a href="index.html">← Back to the training guide</a><a href="app-development.html">Next: Phase 7: App Development →</a></div></div><script>
+(function(){var st={};try{st=JSON.parse(localStorage.getItem("fhg-ticks")||"{}")}catch(e){}
+document.querySelectorAll("#fhg-content input[data-k]").forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener("change",function(){st[b.dataset.k]=b.checked;try{localStorage.setItem("fhg-ticks",JSON.stringify(st))}catch(e){}})});})();
+</script></div></body></html>
