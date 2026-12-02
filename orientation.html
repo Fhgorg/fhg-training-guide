@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 0: Orientation · FHG</title></head>
+<body style="margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div id="fhg-guide"><style>
+#fhg-guide{--p:#7139E8;--lp:#F3EDFF;--dp:#20143A;color:#2a2340;font-size:16px;line-height:1.65;max-width:860px;margin:0 auto;padding:24px 16px 60px;box-sizing:border-box}
+#fhg-guide *{box-sizing:border-box}
+#fhg-guide .fhg-hero{background:var(--dp);color:#fff;border-radius:16px;padding:28px 24px;margin-bottom:28px}
+#fhg-guide .fhg-hero small{color:#cdbcff;letter-spacing:.08em;text-transform:uppercase;font-weight:600;font-size:12px}
+#fhg-guide .fhg-hero h1{color:#fff;margin:6px 0 4px;font-size:28px;line-height:1.25}
+#fhg-guide .fhg-hero p{margin:0;color:#e6ddff}
+#fhg-guide .fhg-gate{background:#fff;border:1px solid #e7defc;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 8px 28px rgba(32,20,58,.06)}
+#fhg-guide .fhg-gate h2{margin:0 0 6px;color:var(--dp);font-size:20px;border:0;padding:0}
+#fhg-guide .fhg-gate p{margin:0 0 18px;color:#5b5470;font-size:15px}
+#fhg-guide .fhg-gate form{display:flex;gap:10px;max-width:420px;margin:0 auto;flex-wrap:wrap}
+#fhg-guide .fhg-gate input{flex:1 1 200px;padding:12px 14px;border:1px solid #d6c8fb;border-radius:10px;font-size:16px;outline:none}
+#fhg-guide .fhg-gate input:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--lp)}
+#fhg-guide .fhg-gate button{flex:1 1 120px;background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;font-weight:600;cursor:pointer}
+#fhg-guide .fhg-err{color:#c0262d;font-size:14px;min-height:20px;margin-top:10px}
+#fhg-guide h2{color:var(--dp);font-size:22px;margin:40px 0 12px;padding-top:16px;border-top:2px solid var(--lp)}
+#fhg-guide #fhg-content>h2:first-child{border-top:0;margin-top:0;padding-top:0}
+#fhg-guide strong{color:var(--dp)}
+#fhg-guide .fhg-tw{overflow-x:auto;margin:14px 0 18px;border:1px solid #e7defc;border-radius:12px}
+#fhg-guide table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+#fhg-guide th{background:var(--lp);color:var(--dp);text-align:left;padding:10px 12px;font-weight:700}
+#fhg-guide td{padding:10px 12px;border-top:1px solid #eee7fd;vertical-align:top}
+#fhg-guide ul,#fhg-guide ol{padding-left:22px}
+#fhg-guide li{margin:5px 0}
+#fhg-guide li.fhg-task{list-style:none;margin-left:-22px}
+#fhg-guide li.fhg-task label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+#fhg-guide li.fhg-task input{width:18px;height:18px;margin-top:4px;accent-color:var(--p);flex:0 0 auto}
+#fhg-guide li.fhg-task input:checked+span{color:#8a84a0;text-decoration:line-through}
+#fhg-guide .fhg-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:10px;flex-wrap:wrap}
+#fhg-guide .fhg-bar span{font-size:14px;color:#5b5470}
+#fhg-guide .fhg-bar button{background:none;border:1px solid #d6c8fb;color:var(--p);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+@media(max-width:600px){#fhg-guide .fhg-hero h1{font-size:23px}}
+
+#fhg-guide a{color:var(--p)}
+#fhg-guide .fhg-btn{display:inline-block;background:var(--p);color:#fff !important;text-decoration:none;font-weight:600;border-radius:10px;padding:11px 18px;margin:6px 0 10px}
+#fhg-guide .fhg-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 22px;font-size:15px}
+#fhg-guide .fhg-nav a{text-decoration:none;font-weight:600}
+#fhg-guide .fhg-toc{background:var(--lp);border-radius:12px;padding:14px 18px;margin:0 0 24px}
+#fhg-guide .fhg-toc b{color:var(--dp)}
+#fhg-guide .fhg-toc ol{margin:8px 0 0;padding-left:20px}
+#fhg-guide table.narrow{min-width:0}
+#fhg-guide h3{color:var(--dp);font-size:18px;margin:28px 0 8px}
+#fhg-guide .fhg-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:2px solid var(--lp)}
+</style>
+<div class="fhg-hero"><small>FHG · Week 0 · 5 days</small><h1>Week 0: Orientation</h1><p>Set up everything you need before you start learning any skill.</p></div>
+<div class="fhg-nav"><a href="index.html">← Back to the training guide</a><a href="graphic-design.html">Next: Phase 1: Graphic Design →</a></div><div id="fhg-content"><div class="fhg-toc"><b>In this course</b><ol><li><a href="#day-1-your-professional-email-and-google-drive">Day 1: Your professional email and Google Drive</a></li><li><a href="#day-2-your-tools-and-your-online-profile">Day 2: Your tools and your online profile</a></li><li><a href="#day-3-computer-and-typing-basics">Day 3: Computer and typing basics</a></li><li><a href="#day-4-files-screenshots-and-screen-recordings">Day 4: Files, screenshots and screen recordings</a></li><li><a href="#day-5-plan-your-routine-and-set-your-goal">Day 5: Plan your routine and set your goal</a></li></ol></div><h2 id="how-this-week-works">How this week works</h2>
+<p>Welcome to FHG. This first week has <strong>5 training days</strong>. You will not learn a skill yet. Instead, you will set up everything you need so that nothing stops you later.</p>
+<p><strong>Do not skip this week, even if you think you know it.</strong> Most new members who struggle later are missing something from this week: a lost password, no Drive folder, or not knowing how to send a file.</p>
+<p>Every day follows the same pattern:</p>
+<ol>
+<li><strong>Read the lesson</strong> and follow each step on your own device. Do one step at a time.</li>
+<li><strong>Tick the checklist</strong> at the end. If you cannot tick an item, go back and repeat that step.</li>
+<li><strong>If you get stuck for more than 15 minutes,</strong> take a screenshot of the problem and ask in the FHG WhatsApp group. Asking early is not a weakness.</li>
+</ol>
+<p><strong>What you need this week</strong></p>
+<ul>
+<li>A laptop is best. If you only have a phone, you can still do this week, but you will need a laptop for most skills later. Talk to your trainer if you do not have one.</li>
+<li>Internet (data or Wi-Fi)</li>
+<li>A small notebook and pen for passwords and notes</li>
+<li>About 3 hours each training day</li>
+</ul>
+<p><strong>Keep a "Passwords and Accounts" page in your notebook.</strong> Every time you create an account this week, write down the website, the email you used and the password. Keep this notebook private and safe.</p>
+<h2 id="day-1-your-professional-email-and-google-drive">Day 1: Your professional email and Google Drive</h2>
+<p><strong>Goal:</strong> create a professional Gmail address and a Google Drive folder where you will keep all your training work.</p>
+<h3 id="part-a-create-a-professional-gmail">Part A: Create a professional Gmail</h3>
+<p>Clients will judge you by your email address. "sweetgirl2004@gmail.com" looks unprofessional; "amaka.okafor@gmail.com" looks serious.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open your browser (Chrome is best) and go to <strong>gmail.com</strong>.</li>
+<li>Click <strong>Create account</strong>, then choose <strong>For my personal use</strong>.</li>
+<li>Type your <strong>real first name</strong> and <strong>last name</strong>. Click <strong>Next</strong>.</li>
+<li>Enter your <strong>date of birth</strong> and <strong>gender</strong>. Click <strong>Next</strong>.</li>
+<li>Google suggests some addresses. Choose <strong>Create your own Gmail address</strong> and type your name in this style:<ul>
+<li>firstname.lastname (for example <strong>amaka.okafor</strong>)</li>
+<li>if that is taken, try firstnamelastname, or add your middle initial (amaka.c.okafor)</li>
+<li><strong>avoid</strong> nicknames, birth years, "baby", "sexy", "boss" and long numbers</li>
+</ul>
+</li>
+<li>Create a strong <strong>password</strong>: at least 10 characters, with letters, numbers and a symbol. Write it in your notebook.</li>
+<li>Add your <strong>phone number</strong> when asked and type the code Google sends you by SMS. This helps you get your account back if you forget the password.</li>
+<li>Agree to the terms. Your Gmail is ready.</li>
+<li>Send a test email to your trainer: subject "FHG – New member [your full name]", message "Hello, this is my new professional email for FHG training."</li>
+</ol>
+<h3 id="part-b-set-up-google-drive">Part B: Set up Google Drive</h3>
+<p>Google Drive is free online storage (15 GB) that comes with your Gmail. Everything you make in training will be saved here so you never lose it, even if your phone or laptop is lost.</p>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Go to <strong>drive.google.com</strong> and sign in with your new Gmail.</li>
+<li>Click <strong>+ New</strong> (top left), then <strong>New folder</strong>. Name it <strong>FHG Training</strong> and click <strong>Create</strong>.</li>
+<li>Double-click <strong>FHG Training</strong> to open it.</li>
+<li>Inside it, create these folders, one by one, using <strong>+ New &gt; New folder</strong>:<ul>
+<li>0 Orientation</li>
+<li>1 Graphic design</li>
+<li>2 Email marketing</li>
+<li>3 Website development</li>
+<li>4 Content creation</li>
+<li>5 Social media marketing</li>
+<li>6 AI automation</li>
+<li>7 App development</li>
+<li>Portfolio</li>
+</ul>
+</li>
+<li>On your phone, install the <strong>Google Drive</strong> app (Play Store or App Store) and sign in with the same Gmail. Check that you can see your FHG Training folder.</li>
+</ol>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori1"><span>I have a professional Gmail in the firstname.lastname style</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori2"><span>My password is written safely in my notebook</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori3"><span>My phone number is added to my Google account</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori4"><span>I sent a test email to my trainer</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori5"><span>My FHG Training folder has all 9 sub-folders</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori6"><span>I can see my folders in the Google Drive app on my phone</span></label></li>
+</ul>
+<h2 id="day-2-your-tools-and-your-online-profile">Day 2: Your tools and your online profile</h2>
+<p><strong>Goal:</strong> sign up for the free tools you will use, create a LinkedIn profile, and join the FHG training group.</p>
+<h3 id="part-a-sign-up-for-canva">Part A: Sign up for Canva</h3>
+<p>Canva is the design tool you will use in Graphic design and later skills.</p>
+<ol>
+<li>Go to <strong>canva.com</strong> and click <strong>Sign up</strong>.</li>
+<li>Choose <strong>Continue with Google</strong> and pick your new professional Gmail. This way you do not need another password.</li>
+<li>If Canva asks what you will use it for, choose <strong>Personal</strong> or <strong>Small business</strong>.</li>
+<li>If Canva offers a free trial of Canva Pro, <strong>skip it</strong> for now. The free plan is enough to start.</li>
+<li>Install the <strong>Canva</strong> app on your phone and sign in with Google the same way.</li>
+</ol>
+<h3 id="part-b-sign-up-for-an-ai-assistant">Part B: Sign up for an AI assistant</h3>
+<p>You will use an AI assistant (ChatGPT or Claude) to help you learn, write and solve problems.</p>
+<ol>
+<li>Go to <strong>chatgpt.com</strong> or <strong>claude.ai</strong>.</li>
+<li>Click <strong>Sign up</strong> and choose <strong>Continue with Google</strong>, using your professional Gmail.</li>
+<li>Type this first message: "I am a beginner learning digital skills. Explain in simple words what graphic design is and what jobs I can do with it." Read the answer.</li>
+<li>Rule for the whole programme: <strong>use AI to learn and to check your work, not to do the work for you.</strong> Your trainer will know the difference.</li>
+</ol>
+<h3 id="part-c-create-your-linkedin-profile">Part C: Create your LinkedIn profile</h3>
+<p>LinkedIn is a professional social network. Clients and employers look you up there.</p>
+<ol>
+<li>Go to <strong>linkedin.com</strong> and click <strong>Join now</strong>. Sign up with your professional Gmail.</li>
+<li>Enter your real name and location (city and country).</li>
+<li><strong>Profile photo:</strong> use a clear photo of your face, looking at the camera, with a plain background and good light (stand facing a window). No group photos, no filters, no sunglasses.</li>
+<li><strong>Headline</strong> (the line under your name). Use: <strong>"Digital Skills Trainee at FHG | Learning Graphic Design, Web Design &amp; Digital Marketing"</strong>. You will update it as you learn.</li>
+<li><strong>About section:</strong> write 2 or 3 sentences about who you are and what you are learning. Example: "I am training in digital skills with FHG, starting with graphic design. I enjoy creating clean, simple designs that help small businesses look professional. I am building my portfolio and open to small projects."</li>
+<li>Click <strong>Add section</strong> and add your education.</li>
+<li>Search for your trainer and other FHG members and send them a connection request.</li>
+</ol>
+<h3 id="part-d-join-the-fhg-training-group">Part D: Join the FHG training group</h3>
+<ol>
+<li>Open the WhatsApp group link your trainer sends you and tap <strong>Join group</strong>.</li>
+<li>Introduce yourself in one message: your name, where you are from, and one sentence about what you want to achieve.</li>
+<li>Read the group rules (pinned message) if there are any.</li>
+</ol>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori7"><span>I can sign in to Canva with my professional Gmail, on laptop and phone</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori8"><span>I have ChatGPT or Claude and sent my first message</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori9"><span>My LinkedIn has a clear photo, headline and About section</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori10"><span>I joined the FHG WhatsApp group and introduced myself</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori11"><span>All new accounts are written in my notebook</span></label></li>
+</ul>
+<h2 id="day-3-computer-and-typing-basics">Day 3: Computer and typing basics</h2>
+<p><strong>Goal:</strong> use your laptop quickly and confidently, and start building typing speed.</p>
+<h3 id="part-a-keyboard-shortcuts-that-save-hours">Part A: Keyboard shortcuts that save hours</h3>
+<p>Learn these by heart. On a <strong>Mac</strong>, use <strong>Cmd</strong> instead of <strong>Ctrl</strong>.</p>
+<div class="fhg-tw"><table class="narrow">
+<thead>
+<tr>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ctrl + C</td>
+<td>Copy</td>
+</tr>
+<tr>
+<td>Ctrl + V</td>
+<td>Paste</td>
+</tr>
+<tr>
+<td>Ctrl + X</td>
+<td>Cut</td>
+</tr>
+<tr>
+<td>Ctrl + Z</td>
+<td>Undo (go back one step)</td>
+</tr>
+<tr>
+<td>Ctrl + A</td>
+<td>Select all</td>
+</tr>
+<tr>
+<td>Ctrl + S</td>
+<td>Save</td>
+</tr>
+<tr>
+<td>Ctrl + F</td>
+<td>Find a word on the page</td>
+</tr>
+<tr>
+<td>Ctrl + T</td>
+<td>Open a new browser tab</td>
+</tr>
+<tr>
+<td>Ctrl + W</td>
+<td>Close the browser tab</td>
+</tr>
+<tr>
+<td>Alt + Tab (Mac: Cmd + Tab)</td>
+<td>Switch between open apps</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step by step</strong></p>
+<ol>
+<li>Open any article in your browser. Use <strong>Ctrl + F</strong> to find a word on the page.</li>
+<li>Select one paragraph with your mouse, copy it with <strong>Ctrl + C</strong>, open a new Google Doc (<strong>docs.google.com &gt; Blank</strong>) and paste it with <strong>Ctrl + V</strong>.</li>
+<li>Delete the paragraph, then bring it back with <strong>Ctrl + Z</strong>.</li>
+<li>Open 3 browser tabs with <strong>Ctrl + T</strong>, switch between them, then close them with <strong>Ctrl + W</strong>.</li>
+<li>Repeat until you can do these without looking at this table.</li>
+</ol>
+<h3 id="part-b-typing-practice">Part B: Typing practice</h3>
+<p>Fast typing makes every skill faster: writing emails, captions, proposals and code.</p>
+<ol>
+<li>Go to <strong>typing.com</strong> and click <strong>Sign up</strong>. Use <strong>Continue with Google</strong> and your professional Gmail.</li>
+<li>Start the <strong>Beginner</strong> lessons. Put your fingers on the <strong>home row</strong> (A S D F for the left hand and J K L ; for the right hand). Your two index fingers rest on <strong>F</strong> and <strong>J</strong> (they have small bumps you can feel).</li>
+<li>Do lessons for <strong>20 minutes</strong>. Look at the screen, not your fingers, even if you are slow at first.</li>
+<li>Do a <strong>typing test</strong> on the site and write your speed in your notebook (words per minute, "wpm").</li>
+<li><strong>From today, practise 20 minutes every day.</strong> Your target is <strong>30 wpm or more</strong> by the end of Graphic design.</li>
+</ol>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori12"><span>I can copy, paste, undo, find and switch tabs using shortcuts</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori13"><span>I created a typing.com account and did 20 minutes of lessons</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori14"><span>I wrote down my starting typing speed</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori15"><span>I know my target: 30+ words per minute</span></label></li>
+</ul>
+<h2 id="day-4-files-screenshots-and-screen-recordings">Day 4: Files, screenshots and screen recordings</h2>
+<p><strong>Goal:</strong> handle files like a professional: download, rename, zip, upload, share, and capture your screen.</p>
+<h3 id="part-a-downloading-and-finding-files">Part A: Downloading and finding files</h3>
+<ol>
+<li>Find any free image on <strong>unsplash.com</strong> and click <strong>Download</strong>.</li>
+<li>Find the file on your computer:<ul>
+<li><strong>Windows:</strong> open <strong>File Explorer</strong> (the yellow folder icon) and click <strong>Downloads</strong>.</li>
+<li><strong>Mac:</strong> open <strong>Finder</strong> and click <strong>Downloads</strong>.</li>
+<li><strong>Android phone:</strong> open the <strong>Files</strong> app and go to <strong>Downloads</strong>.</li>
+</ul>
+</li>
+</ol>
+<h3 id="part-b-renaming-files">Part B: Renaming files</h3>
+<p>Clients and trainers hate files called "IMG_20261202_093412.jpg". Always name files clearly.</p>
+<ol>
+<li><strong>Windows:</strong> right-click the file, click <strong>Rename</strong> (or press <strong>F2</strong>), type the new name and press <strong>Enter</strong>.</li>
+<li><strong>Mac:</strong> click the file once, press <strong>Enter</strong>, type the new name and press <strong>Enter</strong> again.</li>
+<li>Use this naming style: <strong>yourname-task-day.png</strong>, for example <strong>amaka-practice-day4.png</strong>.</li>
+</ol>
+<h3 id="part-c-zipping-files-putting-many-files-into-one">Part C: Zipping files (putting many files into one)</h3>
+<p>When you send many files to a client, put them in one zip file.</p>
+<ol>
+<li>Put 3 files in one folder.</li>
+<li><strong>Windows:</strong> right-click the folder and choose <strong>Compress to ZIP file</strong> (on older Windows: <strong>Send to &gt; Compressed (zipped) folder</strong>).</li>
+<li><strong>Mac:</strong> right-click the folder and choose <strong>Compress</strong>.</li>
+<li>A new file ending in <strong>.zip</strong> appears. That is the file you send.</li>
+</ol>
+<h3 id="part-d-uploading-and-sharing-from-google-drive">Part D: Uploading and sharing from Google Drive</h3>
+<ol>
+<li>Go to <strong>drive.google.com</strong> and open <strong>FHG Training &gt; 0 Orientation</strong>.</li>
+<li>Drag your renamed image from your computer into the Drive window (or click <strong>+ New &gt; File upload</strong>).</li>
+<li>Right-click the file and choose <strong>Share &gt; Copy link</strong>. If it says only some people can open it, change <strong>General access</strong> to <strong>Anyone with the link</strong> and set it to <strong>Viewer</strong>.</li>
+<li>Paste the link into a WhatsApp message to yourself and open it, to check that it works.</li>
+</ol>
+<h3 id="part-e-screenshots">Part E: Screenshots</h3>
+<div class="fhg-tw"><table class="narrow">
+<thead>
+<tr>
+<th>Device</th>
+<th>How to take a screenshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td>Press <strong>Windows key + Shift + S</strong>, then drag around the area you want</td>
+</tr>
+<tr>
+<td>Mac</td>
+<td>Press <strong>Cmd + Shift + 4</strong>, then drag around the area you want</td>
+</tr>
+<tr>
+<td>Android</td>
+<td>Press <strong>Power + Volume down</strong> at the same time</td>
+</tr>
+<tr>
+<td>iPhone</td>
+<td>Press <strong>Side button + Volume up</strong> (older iPhones with a Home button: <strong>Home + Side button</strong>)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="part-f-screen-recordings">Part F: Screen recordings</h3>
+<p>You will record your screen to show your work (for example, an automation working in Phase 6).</p>
+<div class="fhg-tw"><table class="narrow">
+<thead>
+<tr>
+<th>Device</th>
+<th>How to record your screen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 11</td>
+<td>Open <strong>Snipping Tool</strong> and choose the <strong>video camera</strong> (Record) option</td>
+</tr>
+<tr>
+<td>Mac</td>
+<td>Press <strong>Cmd + Shift + 5</strong> and choose <strong>Record</strong></td>
+</tr>
+<tr>
+<td>Android</td>
+<td>Swipe down from the top of the screen twice and tap <strong>Screen record</strong></td>
+</tr>
+<tr>
+<td>iPhone</td>
+<td>Open <strong>Control Centre</strong> and tap the <strong>Screen Recording</strong> button (if it is missing, add it in <strong>Settings &gt; Control Centre</strong>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Practice task:</strong> record a 30-second video of yourself opening your FHG Training folder in Google Drive. Upload it to the <strong>0 Orientation</strong> folder and share the link with your trainer.</p>
+<p><strong>Check yourself</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori16"><span>I can find my downloaded files</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori17"><span>I can rename files with clear names</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori18"><span>I can zip a folder</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori19"><span>I can upload to Drive and share a link that works</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori20"><span>I can take a screenshot and a screen recording on my device</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori21"><span>I sent my screen recording link to my trainer</span></label></li>
+</ul>
+<h2 id="day-5-plan-your-routine-and-set-your-goal">Day 5: Plan your routine and set your goal</h2>
+<p><strong>Goal:</strong> know exactly when you will study, what you want to achieve, and how the programme works.</p>
+<h3 id="part-a-plan-your-weekly-schedule">Part A: Plan your weekly schedule</h3>
+<ol>
+<li>With your trainer, agree which days you come to the office and which days you practise at home.</li>
+<li>In your notebook, draw your week (Monday to Sunday) and write your training times for each day. Aim for <strong>about 15 hours a week</strong> in total.</li>
+<li>Use the daily routine for the whole programme:<ol>
+<li>1 hour: watch or attend the lesson</li>
+<li>2 hours: practise what you learnt</li>
+<li>15 minutes: save your work in Drive and note what confused you</li>
+<li>Once a week: submit your weekly task in the group</li>
+</ol>
+</li>
+<li>Set a daily alarm on your phone for your study time, called "FHG training".</li>
+</ol>
+<h3 id="part-b-write-your-goal">Part B: Write your goal</h3>
+<ol>
+<li>Write one sentence in your notebook: <strong>what you want to earn, from what, and by when.</strong> Example: "I will earn my first ₦50,000 from graphic design clients by the end of March."</li>
+<li>Write one sentence about <strong>why</strong> this matters to you. Read both sentences when you feel like giving up.</li>
+</ol>
+<h3 id="part-c-read-the-whole-guide-once">Part C: Read the whole guide once</h3>
+<ol>
+<li>Open the FHG training guide and read it from start to end, once. You do not need to remember everything.</li>
+<li>Write down 3 questions you have and ask your trainer.</li>
+<li>From tomorrow, <strong>focus only on Phase 1: Graphic design.</strong> Do not start any other skill.</li>
+</ol>
+<p><strong>Check yourself (Week 0 complete)</strong></p>
+<ul>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori22"><span>My weekly schedule is written and agreed with my trainer</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori23"><span>My daily "FHG training" alarm is set</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori24"><span>My goal and my "why" are written in my notebook</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori25"><span>I have read the whole guide once and asked my questions</span></label></li>
+<li class="fhg-task"><label><input type="checkbox" data-k="ori26"><span>I am ready to start Phase 1: Graphic design</span></label></li>
+</ul>
+<p><strong>When everything is ticked, post "Week 0 complete" in the FHG group and start the Graphic design course.</strong></p><div class="fhg-foot"><a href="index.html">← Back to the training guide</a><a href="graphic-design.html">Next: Phase 1: Graphic Design →</a></div></div><script>
+(function(){var st={};try{st=JSON.parse(localStorage.getItem("fhg-ticks")||"{}")}catch(e){}
+document.querySelectorAll("#fhg-content input[data-k]").forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener("change",function(){st[b.dataset.k]=b.checked;try{localStorage.setItem("fhg-ticks",JSON.stringify(st))}catch(e){}})});})();
+</script></div></body></html>
